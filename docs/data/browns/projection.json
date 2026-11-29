@@ -3,29 +3,29 @@
     "group_id": "browns",
     "season": 2026,
     "as_of_week": null,
-    "generated_at": "2026-11-22T15:12:50.470817+00:00",
-    "cache_fetched_at": "2026-11-22T15:12:50.223775+00:00",
+    "generated_at": "2026-11-29T16:09:57.174177+00:00",
+    "cache_fetched_at": "2026-11-29T16:09:56.947815+00:00",
     "ratings_source": "SP+",
     "scoring_metric": "pace",
     "simulation_error": null,
-    "ratings_asof": "2026-11-22T15:12:50.223775+00:00",
-    "prior_week": 11,
+    "ratings_asof": "2026-11-29T16:09:56.947815+00:00",
+    "prior_week": 12,
     "pace_stale": false
   },
   "managers": [
     {
       "manager_id": "todd",
       "display_name": "Todd",
-      "expected_total": 4.707677660385502,
-      "expected_total_display": "+4.7",
-      "expected_total_prior": 4.477356257632466,
-      "expected_total_move": 0.23032140275303625,
-      "expected_total_move_display": "+0.2",
-      "p05": 3.0,
+      "expected_total": 5.0,
+      "expected_total_display": "+5.0",
+      "expected_total_prior": 4.707677660385502,
+      "expected_total_move": 0.29232233961449783,
+      "expected_total_move_display": "+0.3",
+      "p05": 5.0,
       "p50": 5.0,
-      "p95": 6.0,
-      "p_win_pool": 0.92435,
-      "floor": 3.0,
+      "p95": 5.0,
+      "p_win_pool": 1.0,
+      "floor": 5.0,
       "picks": [
         {
           "team": "Boise State",
@@ -33,32 +33,15 @@
           "line": 7.5,
           "direction": "O",
           "p_beat_line": 1.0,
-          "expected_delta": 2.340138542363409,
-          "expected_final_wins": 9.840138542363409,
+          "expected_delta": 2.5,
+          "expected_final_wins": 10.0,
           "win_distribution": [
             {
-              "wins": 9,
-              "prob": 0.159861
-            },
-            {
               "wins": 10,
-              "prob": 0.840139
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401860926,
-              "start_date": "2026-11-28T23:00:00.000Z",
-              "opponent": "Colorado State",
-              "home_away": "away",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.8401385423634093,
-              "p_win_pct": "84%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401858433,
@@ -235,24 +218,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401860926,
+              "start_date": "2026-11-28T23:00:00.000Z",
+              "opponent": "Colorado State",
+              "home_away": "away",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.8401385423634093,
+              "p_win_pct": "84%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 9,
+          "banked_wins": 10,
           "banked_losses": 2,
-          "floor": 1.5,
+          "floor": 2.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 9,
-            "expected_wins": 7.96,
-            "delta": 1.04,
+            "banked_games": 12,
+            "actual_wins": 10,
+            "expected_wins": 8.8,
+            "delta": 1.2,
             "state": "ahead"
           },
-          "expected_delta_display": "+2.3"
+          "expected_delta_display": "+2.5"
         },
         {
           "team": "South Florida",
@@ -260,32 +259,15 @@
           "line": 8.5,
           "direction": "U",
           "p_beat_line": 1.0,
-          "expected_delta": 1.711064878986174,
-          "expected_final_wins": 6.788935121013826,
+          "expected_delta": 1.5,
+          "expected_final_wins": 7.0,
           "win_distribution": [
             {
-              "wins": 6,
-              "prob": 0.211065
-            },
-            {
               "wins": 7,
-              "prob": 0.788935
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401862839,
-              "start_date": "2026-11-28T20:30:00.000Z",
-              "opponent": "Tulane",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.7889351210138257,
-              "p_win_pct": "79%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401862699,
@@ -462,57 +444,56 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401862839,
+              "start_date": "2026-11-28T20:30:00.000Z",
+              "opponent": "Tulane",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.7889351210138257,
+              "p_win_pct": "79%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 6,
+          "banked_wins": 7,
           "banked_losses": 5,
           "floor": 1.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 6,
-            "expected_wins": 7.41,
-            "delta": -1.41,
+            "banked_games": 12,
+            "actual_wins": 7,
+            "expected_wins": 8.2,
+            "delta": -1.2,
             "state": "behind"
           },
-          "expected_delta_display": "+1.7"
+          "expected_delta_display": "+1.5"
         },
         {
           "team": "James Madison",
           "conference": "Sun Belt",
           "line": 8.5,
           "direction": "U",
-          "p_beat_line": 0.163881,
-          "expected_delta": -0.33611889543191076,
-          "expected_final_wins": 8.83611889543191,
+          "p_beat_line": 0.0,
+          "expected_delta": -0.5,
+          "expected_final_wins": 9.0,
           "win_distribution": [
             {
-              "wins": 8,
-              "prob": 0.163881
-            },
-            {
               "wins": 9,
-              "prob": 0.836119
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401869947,
-              "start_date": "2026-11-28T19:00:00.000Z",
-              "opponent": "Coastal Carolina",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.8361188954319113,
-              "p_win_pct": "84%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401869960,
@@ -689,24 +670,40 @@
               "forecast_captured_at": "2026-11-08T14:14:58.401691+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401869947,
+              "start_date": "2026-11-28T19:00:00.000Z",
+              "opponent": "Coastal Carolina",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.8361188954319113,
+              "p_win_pct": "84%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 8,
+          "banked_wins": 9,
           "banked_losses": 3,
           "floor": -0.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 8,
-            "expected_wins": 8.32,
-            "delta": -0.32,
+            "banked_games": 12,
+            "actual_wins": 9,
+            "expected_wins": 9.15,
+            "delta": -0.15,
             "state": "on_pace"
           },
-          "expected_delta_display": "-0.3"
+          "expected_delta_display": "-0.5"
         },
         {
           "team": "Iowa State",
@@ -714,32 +711,15 @@
           "line": 4.5,
           "direction": "O",
           "p_beat_line": 1.0,
-          "expected_delta": 0.99259313446783,
-          "expected_final_wins": 5.49259313446783,
+          "expected_delta": 1.5,
+          "expected_final_wins": 6.0,
           "win_distribution": [
             {
-              "wins": 5,
-              "prob": 0.507407
-            },
-            {
               "wins": 6,
-              "prob": 0.492593
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401856878,
-              "start_date": "2026-11-28T19:00:00.000Z",
-              "opponent": "Kansas State",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.4925931344678305,
-              "p_win_pct": "49%",
-              "bucket": "toss_up",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401856779,
@@ -916,24 +896,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401856878,
+              "start_date": "2026-11-28T19:00:00.000Z",
+              "opponent": "Kansas State",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.4925931344678305,
+              "p_win_pct": "49%",
+              "bucket": "toss_up",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 5,
+          "banked_wins": 6,
           "banked_losses": 6,
-          "floor": 0.5,
+          "floor": 1.5,
           "outlook": {
             "likely_wins": 0,
-            "toss_ups": 1,
+            "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 5,
-            "expected_wins": 4.72,
-            "delta": 0.28,
-            "state": "on_pace"
+            "banked_games": 12,
+            "actual_wins": 6,
+            "expected_wins": 5.22,
+            "delta": 0.78,
+            "state": "ahead"
           },
-          "expected_delta_display": "+1.0"
+          "expected_delta_display": "+1.5"
         }
       ],
       "rank": 1
@@ -941,16 +937,16 @@
     {
       "manager_id": "mark",
       "display_name": "Mark",
-      "expected_total": 2.960449644345437,
+      "expected_total": 3.0,
       "expected_total_display": "+3.0",
-      "expected_total_prior": 4.533271191206929,
-      "expected_total_move": -1.5728215468614914,
-      "expected_total_move_display": "-1.6",
-      "p05": 2.0,
+      "expected_total_prior": 2.960449644345437,
+      "expected_total_move": 0.039550355654562885,
+      "expected_total_move_display": "0.0",
+      "p05": 3.0,
       "p50": 3.0,
-      "p95": 4.0,
-      "p_win_pool": 0.0755,
-      "floor": 1.0,
+      "p95": 3.0,
+      "p_win_pool": 0.0,
+      "floor": 3.0,
       "picks": [
         {
           "team": "Maryland",
@@ -958,32 +954,15 @@
           "line": 5.5,
           "direction": "U",
           "p_beat_line": 1.0,
-          "expected_delta": 1.1624148114395219,
-          "expected_final_wins": 4.337585188560478,
+          "expected_delta": 1.5,
+          "expected_final_wins": 4.0,
           "win_distribution": [
             {
               "wins": 4,
-              "prob": 0.662415
-            },
-            {
-              "wins": 5,
-              "prob": 0.337585
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401858539,
-              "start_date": "2026-11-28T20:30:00.000Z",
-              "opponent": "Penn State",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.3375851885604785,
-              "p_win_pct": "34%",
-              "bucket": "likely_loss",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401858427,
@@ -1160,24 +1139,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401858539,
+              "start_date": "2026-11-28T20:30:00.000Z",
+              "opponent": "Penn State",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "L",
+              "completed": true,
+              "p_win": 0.3375851885604785,
+              "p_win_pct": "34%",
+              "bucket": "likely_loss",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
           "banked_wins": 4,
-          "banked_losses": 7,
-          "floor": 0.5,
+          "banked_losses": 8,
+          "floor": 1.5,
           "outlook": {
             "likely_wins": 0,
             "toss_ups": 0,
-            "likely_losses": 1
+            "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
+            "banked_games": 12,
             "actual_wins": 4,
-            "expected_wins": 4.55,
-            "delta": -0.55,
+            "expected_wins": 4.89,
+            "delta": -0.89,
             "state": "behind"
           },
-          "expected_delta_display": "+1.2"
+          "expected_delta_display": "+1.5"
         },
         {
           "team": "Notre Dame",
@@ -1185,32 +1180,15 @@
           "line": 11.5,
           "direction": "U",
           "p_beat_line": 1.0,
-          "expected_delta": 0.6436640489054373,
-          "expected_final_wins": 10.856335951094563,
+          "expected_delta": 0.5,
+          "expected_final_wins": 11.0,
           "win_distribution": [
             {
-              "wins": 10,
-              "prob": 0.143664
-            },
-            {
               "wins": 11,
-              "prob": 0.856336
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401858314,
-              "start_date": "2026-11-28T17:00:00.000Z",
-              "opponent": "Syracuse",
-              "home_away": "away",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.8563359510945621,
-              "p_win_pct": "86%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401858438,
@@ -1387,24 +1365,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401858314,
+              "start_date": "2026-11-28T17:00:00.000Z",
+              "opponent": "Syracuse",
+              "home_away": "away",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.8563359510945621,
+              "p_win_pct": "86%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 10,
+          "banked_wins": 11,
           "banked_losses": 1,
           "floor": 0.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 10,
-            "expected_wins": 9.04,
-            "delta": 0.96,
+            "banked_games": 12,
+            "actual_wins": 11,
+            "expected_wins": 9.9,
+            "delta": 1.1,
             "state": "ahead"
           },
-          "expected_delta_display": "+0.6"
+          "expected_delta_display": "+0.5"
         },
         {
           "team": "Duke",
@@ -1412,32 +1406,15 @@
           "line": 5.5,
           "direction": "O",
           "p_beat_line": 1.0,
-          "expected_delta": 1.7476638011390717,
-          "expected_final_wins": 7.247663801139072,
+          "expected_delta": 1.5,
+          "expected_final_wins": 7.0,
           "win_distribution": [
             {
               "wins": 7,
-              "prob": 0.752336
-            },
-            {
-              "wins": 8,
-              "prob": 0.247664
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401858312,
-              "start_date": "2026-11-28T20:30:00.000Z",
-              "opponent": "Wake Forest",
-              "home_away": "away",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.24766380113907163,
-              "p_win_pct": "25%",
-              "bucket": "likely_loss",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401858209,
@@ -1614,24 +1591,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401858312,
+              "start_date": "2026-11-28T20:30:00.000Z",
+              "opponent": "Wake Forest",
+              "home_away": "away",
+              "week": 13,
+              "neutral": false,
+              "result": "L",
+              "completed": true,
+              "p_win": 0.24766380113907163,
+              "p_win_pct": "25%",
+              "bucket": "likely_loss",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
           "banked_wins": 7,
-          "banked_losses": 4,
+          "banked_losses": 5,
           "floor": 1.5,
           "outlook": {
             "likely_wins": 0,
             "toss_ups": 0,
-            "likely_losses": 1
+            "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
+            "banked_games": 12,
             "actual_wins": 7,
-            "expected_wins": 7.69,
-            "delta": -0.69,
+            "expected_wins": 7.94,
+            "delta": -0.94,
             "state": "behind"
           },
-          "expected_delta_display": "+1.7"
+          "expected_delta_display": "+1.5"
         },
         {
           "team": "Indiana",
@@ -1639,32 +1632,15 @@
           "line": 10.5,
           "direction": "O",
           "p_beat_line": 0.0,
-          "expected_delta": -0.5932930171385937,
-          "expected_final_wins": 9.906706982861406,
+          "expected_delta": -0.5,
+          "expected_final_wins": 10.0,
           "win_distribution": [
             {
-              "wins": 9,
-              "prob": 0.093293
-            },
-            {
               "wins": 10,
-              "prob": 0.906707
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401858538,
-              "start_date": "2026-11-29T00:00:00.000Z",
-              "opponent": "Purdue",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.906706982861407,
-              "p_win_pct": "91%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401858425,
@@ -1841,24 +1817,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401858538,
+              "start_date": "2026-11-29T00:00:00.000Z",
+              "opponent": "Purdue",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.906706982861407,
+              "p_win_pct": "91%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 9,
+          "banked_wins": 10,
           "banked_losses": 2,
-          "floor": -1.5,
+          "floor": -0.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 9,
-            "expected_wins": 8.57,
-            "delta": 0.43,
-            "state": "on_pace"
+            "banked_games": 12,
+            "actual_wins": 10,
+            "expected_wins": 9.47,
+            "delta": 0.53,
+            "state": "ahead"
           },
-          "expected_delta_display": "-0.6"
+          "expected_delta_display": "-0.5"
         }
       ],
       "rank": 2
@@ -1866,16 +1858,16 @@
     {
       "manager_id": "josh",
       "display_name": "Josh",
-      "expected_total": 0.38958260707764847,
-      "expected_total_display": "+0.4",
-      "expected_total_prior": -0.20531180261116777,
-      "expected_total_move": 0.5948944096888162,
+      "expected_total": 1.0,
+      "expected_total_display": "+1.0",
+      "expected_total_prior": 0.38958260707764847,
+      "expected_total_move": 0.6104173929223515,
       "expected_total_move_display": "+0.6",
-      "p05": -1.0,
-      "p50": 0.0,
-      "p95": 2.0,
-      "p_win_pool": 0.00015,
-      "floor": -1.0,
+      "p05": 1.0,
+      "p50": 1.0,
+      "p95": 1.0,
+      "p_win_pool": 0.0,
+      "floor": 1.0,
       "picks": [
         {
           "team": "Stanford",
@@ -1883,32 +1875,15 @@
           "line": 3.5,
           "direction": "O",
           "p_beat_line": 1.0,
-          "expected_delta": 2.722379739027663,
-          "expected_final_wins": 6.222379739027663,
+          "expected_delta": 3.5,
+          "expected_final_wins": 7.0,
           "win_distribution": [
             {
-              "wins": 6,
-              "prob": 0.77762
-            },
-            {
               "wins": 7,
-              "prob": 0.22238
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401858316,
-              "start_date": "2026-11-28T20:30:00.000Z",
-              "opponent": "SMU",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.2223797390276632,
-              "p_win_pct": "22%",
-              "bucket": "likely_loss",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401858201,
@@ -2085,57 +2060,56 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401858316,
+              "start_date": "2026-11-28T20:30:00.000Z",
+              "opponent": "SMU",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.2223797390276632,
+              "p_win_pct": "22%",
+              "bucket": "likely_loss",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 6,
+          "banked_wins": 7,
           "banked_losses": 5,
-          "floor": 2.5,
+          "floor": 3.5,
           "outlook": {
             "likely_wins": 0,
             "toss_ups": 0,
-            "likely_losses": 1
+            "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 6,
-            "expected_wins": 3.59,
-            "delta": 2.41,
+            "banked_games": 12,
+            "actual_wins": 7,
+            "expected_wins": 3.81,
+            "delta": 3.19,
             "state": "ahead"
           },
-          "expected_delta_display": "+2.7"
+          "expected_delta_display": "+3.5"
         },
         {
           "team": "Florida",
           "conference": "SEC",
           "line": 7.5,
           "direction": "U",
-          "p_beat_line": 0.568093,
-          "expected_delta": 0.06809280951264629,
-          "expected_final_wins": 7.431907190487354,
+          "p_beat_line": 0.0,
+          "expected_delta": -0.5,
+          "expected_final_wins": 8.0,
           "win_distribution": [
             {
-              "wins": 7,
-              "prob": 0.568093
-            },
-            {
               "wins": 8,
-              "prob": 0.431907
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401856759,
-              "start_date": "2026-11-27T20:30:00.000Z",
-              "opponent": "Florida State",
-              "home_away": "away",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.431907190487354,
-              "p_win_pct": "43%",
-              "bucket": "toss_up",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401856637,
@@ -2312,24 +2286,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401856759,
+              "start_date": "2026-11-27T20:30:00.000Z",
+              "opponent": "Florida State",
+              "home_away": "away",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.431907190487354,
+              "p_win_pct": "43%",
+              "bucket": "toss_up",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 7,
+          "banked_wins": 8,
           "banked_losses": 4,
           "floor": -0.5,
           "outlook": {
             "likely_wins": 0,
-            "toss_ups": 1,
+            "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 7,
-            "expected_wins": 5.45,
-            "delta": 1.55,
+            "banked_games": 12,
+            "actual_wins": 8,
+            "expected_wins": 5.88,
+            "delta": 2.12,
             "state": "ahead"
           },
-          "expected_delta_display": "+0.1"
+          "expected_delta_display": "-0.5"
         },
         {
           "team": "BYU",
@@ -2337,32 +2327,15 @@
           "line": 8.5,
           "direction": "U",
           "p_beat_line": 0.0,
-          "expected_delta": -1.3309805500849485,
-          "expected_final_wins": 9.830980550084949,
+          "expected_delta": -1.5,
+          "expected_final_wins": 10.0,
           "win_distribution": [
             {
-              "wins": 9,
-              "prob": 0.169019
-            },
-            {
               "wins": 10,
-              "prob": 0.830981
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401856876,
-              "start_date": "2026-11-28T20:30:00.000Z",
-              "opponent": "Cincinnati",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.8309805500849488,
-              "p_win_pct": "83%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401856775,
@@ -2539,24 +2512,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401856876,
+              "start_date": "2026-11-28T20:30:00.000Z",
+              "opponent": "Cincinnati",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.8309805500849488,
+              "p_win_pct": "83%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 9,
+          "banked_wins": 10,
           "banked_losses": 2,
           "floor": -1.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 9,
-            "expected_wins": 7.63,
-            "delta": 1.37,
+            "banked_games": 12,
+            "actual_wins": 10,
+            "expected_wins": 8.46,
+            "delta": 1.54,
             "state": "ahead"
           },
-          "expected_delta_display": "-1.3"
+          "expected_delta_display": "-1.5"
         },
         {
           "team": "Virginia",
@@ -2564,32 +2553,15 @@
           "line": 7.5,
           "direction": "O",
           "p_beat_line": 0.0,
-          "expected_delta": -1.0699093913777125,
-          "expected_final_wins": 6.4300906086222875,
+          "expected_delta": -0.5,
+          "expected_final_wins": 7.0,
           "win_distribution": [
             {
-              "wins": 6,
-              "prob": 0.569909
-            },
-            {
               "wins": 7,
-              "prob": 0.430091
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401858317,
-              "start_date": "2026-11-28T20:00:00.000Z",
-              "opponent": "Virginia Tech",
-              "home_away": "away",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.4300906086222876,
-              "p_win_pct": "43%",
-              "bucket": "toss_up",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401858202,
@@ -2766,24 +2738,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401858317,
+              "start_date": "2026-11-28T20:00:00.000Z",
+              "opponent": "Virginia Tech",
+              "home_away": "away",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.4300906086222876,
+              "p_win_pct": "43%",
+              "bucket": "toss_up",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 6,
+          "banked_wins": 7,
           "banked_losses": 5,
-          "floor": -1.5,
+          "floor": -0.5,
           "outlook": {
             "likely_wins": 0,
-            "toss_ups": 1,
+            "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 6,
-            "expected_wins": 6.36,
-            "delta": -0.36,
+            "banked_games": 12,
+            "actual_wins": 7,
+            "expected_wins": 6.79,
+            "delta": 0.21,
             "state": "on_pace"
           },
-          "expected_delta_display": "-1.1"
+          "expected_delta_display": "-0.5"
         }
       ],
       "rank": 3
@@ -2791,16 +2779,16 @@
     {
       "manager_id": "bryan",
       "display_name": "Bryan",
-      "expected_total": 0.25900032136934215,
-      "expected_total_display": "+0.3",
-      "expected_total_prior": 1.7435085020975452,
-      "expected_total_move": -1.484508180728203,
-      "expected_total_move_display": "-1.5",
-      "p05": -1.0,
+      "expected_total": 0.0,
+      "expected_total_display": "0.0",
+      "expected_total_prior": 0.25900032136934215,
+      "expected_total_move": -0.25900032136934215,
+      "expected_total_move_display": "-0.3",
+      "p05": 0.0,
       "p50": 0.0,
-      "p95": 2.0,
+      "p95": 0.0,
       "p_win_pool": 0.0,
-      "floor": -2.0,
+      "floor": 0.0,
       "picks": [
         {
           "team": "Michigan",
@@ -2808,32 +2796,15 @@
           "line": 8.5,
           "direction": "U",
           "p_beat_line": 1.0,
-          "expected_delta": 2.3267781078371392,
-          "expected_final_wins": 6.173221892162861,
+          "expected_delta": 2.5,
+          "expected_final_wins": 6.0,
           "win_distribution": [
             {
               "wins": 6,
-              "prob": 0.826778
-            },
-            {
-              "wins": 7,
-              "prob": 0.173222
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401858540,
-              "start_date": "2026-11-28T17:00:00.000Z",
-              "opponent": "Ohio State",
-              "home_away": "away",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.17322189216286032,
-              "p_win_pct": "17%",
-              "bucket": "likely_loss",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401858428,
@@ -3010,57 +2981,56 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401858540,
+              "start_date": "2026-11-28T17:00:00.000Z",
+              "opponent": "Ohio State",
+              "home_away": "away",
+              "week": 13,
+              "neutral": false,
+              "result": "L",
+              "completed": true,
+              "p_win": 0.17322189216286032,
+              "p_win_pct": "17%",
+              "bucket": "likely_loss",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
           "banked_wins": 6,
-          "banked_losses": 5,
-          "floor": 1.5,
+          "banked_losses": 6,
+          "floor": 2.5,
           "outlook": {
             "likely_wins": 0,
             "toss_ups": 0,
-            "likely_losses": 1
+            "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
+            "banked_games": 12,
             "actual_wins": 6,
-            "expected_wins": 5.95,
-            "delta": 0.05,
+            "expected_wins": 6.12,
+            "delta": -0.12,
             "state": "on_pace"
           },
-          "expected_delta_display": "+2.3"
+          "expected_delta_display": "+2.5"
         },
         {
           "team": "Texas",
           "conference": "SEC",
           "line": 9.5,
           "direction": "U",
-          "p_beat_line": 0.299045,
-          "expected_delta": -0.20095546631921302,
-          "expected_final_wins": 9.700955466319213,
+          "p_beat_line": 0.0,
+          "expected_delta": -0.5,
+          "expected_final_wins": 10.0,
           "win_distribution": [
             {
-              "wins": 9,
-              "prob": 0.299045
-            },
-            {
               "wins": 10,
-              "prob": 0.700955
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401856756,
-              "start_date": "2026-11-28T00:30:00.000Z",
-              "opponent": "Texas A&M",
-              "home_away": "away",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.7009554663192125,
-              "p_win_pct": "70%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401856667,
@@ -3237,57 +3207,56 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401856756,
+              "start_date": "2026-11-28T00:30:00.000Z",
+              "opponent": "Texas A&M",
+              "home_away": "away",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.7009554663192125,
+              "p_win_pct": "70%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 9,
+          "banked_wins": 10,
           "banked_losses": 2,
           "floor": -0.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 9,
-            "expected_wins": 7.76,
-            "delta": 1.24,
+            "banked_games": 12,
+            "actual_wins": 10,
+            "expected_wins": 8.46,
+            "delta": 1.54,
             "state": "ahead"
           },
-          "expected_delta_display": "-0.2"
+          "expected_delta_display": "-0.5"
         },
         {
           "team": "Kent State",
           "conference": "MAC",
           "line": 3.5,
           "direction": "O",
-          "p_beat_line": 0.344243,
-          "expected_delta": -0.15575744116241008,
-          "expected_final_wins": 3.34424255883759,
+          "p_beat_line": 0.0,
+          "expected_delta": -0.5,
+          "expected_final_wins": 3.0,
           "win_distribution": [
             {
               "wins": 3,
-              "prob": 0.655757
-            },
-            {
-              "wins": 4,
-              "prob": 0.344243
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401866470,
-              "start_date": "2026-11-25T00:00:00.000Z",
-              "opponent": "Eastern Michigan",
-              "home_away": "away",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.34424255883759003,
-              "p_win_pct": "34%",
-              "bucket": "likely_loss",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401856665,
@@ -3464,24 +3433,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401866470,
+              "start_date": "2026-11-25T00:00:00.000Z",
+              "opponent": "Eastern Michigan",
+              "home_away": "away",
+              "week": 13,
+              "neutral": false,
+              "result": "L",
+              "completed": true,
+              "p_win": 0.34424255883759003,
+              "p_win_pct": "34%",
+              "bucket": "likely_loss",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
           "banked_wins": 3,
-          "banked_losses": 8,
+          "banked_losses": 9,
           "floor": -0.5,
           "outlook": {
             "likely_wins": 0,
             "toss_ups": 0,
-            "likely_losses": 1
+            "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
+            "banked_games": 12,
             "actual_wins": 3,
-            "expected_wins": 3.6,
-            "delta": -0.6,
+            "expected_wins": 3.94,
+            "delta": -0.94,
             "state": "behind"
           },
-          "expected_delta_display": "-0.2"
+          "expected_delta_display": "-0.5"
         },
         {
           "team": "South Florida",
@@ -3489,32 +3474,15 @@
           "line": 8.5,
           "direction": "O",
           "p_beat_line": 0.0,
-          "expected_delta": -1.711064878986174,
-          "expected_final_wins": 6.788935121013826,
+          "expected_delta": -1.5,
+          "expected_final_wins": 7.0,
           "win_distribution": [
             {
-              "wins": 6,
-              "prob": 0.211065
-            },
-            {
               "wins": 7,
-              "prob": 0.788935
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401862839,
-              "start_date": "2026-11-28T20:30:00.000Z",
-              "opponent": "Tulane",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.7889351210138257,
-              "p_win_pct": "79%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401862699,
@@ -3691,24 +3659,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401862839,
+              "start_date": "2026-11-28T20:30:00.000Z",
+              "opponent": "Tulane",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.7889351210138257,
+              "p_win_pct": "79%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 6,
+          "banked_wins": 7,
           "banked_losses": 5,
-          "floor": -2.5,
+          "floor": -1.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 6,
-            "expected_wins": 7.41,
-            "delta": -1.41,
+            "banked_games": 12,
+            "actual_wins": 7,
+            "expected_wins": 8.2,
+            "delta": -1.2,
             "state": "behind"
           },
-          "expected_delta_display": "-1.7"
+          "expected_delta_display": "-1.5"
         }
       ],
       "rank": 4
@@ -3716,16 +3700,16 @@
     {
       "manager_id": "hauck",
       "display_name": "Matt Hauck",
-      "expected_total": -1.4451090589152047,
-      "expected_total_display": "-1.4",
-      "expected_total_prior": -0.9808035745235149,
-      "expected_total_move": -0.46430548439168984,
-      "expected_total_move_display": "-0.5",
-      "p05": -3.0,
+      "expected_total": -0.5203591075470246,
+      "expected_total_display": "-0.5",
+      "expected_total_prior": -1.4451090589152047,
+      "expected_total_move": 0.9247499513681801,
+      "expected_total_move_display": "+0.9",
+      "p05": -1.0,
       "p50": -1.0,
       "p95": 0.0,
       "p_win_pool": 0.0,
-      "floor": -4.0,
+      "floor": -1.0,
       "picks": [
         {
           "team": "Navy",
@@ -3733,35 +3717,19 @@
           "line": 7.5,
           "direction": "O",
           "p_beat_line": 0.0,
-          "expected_delta": -2.230193170901945,
-          "expected_final_wins": 5.269806829098055,
+          "expected_delta": -2.0203591075470246,
+          "expected_final_wins": 5.479640892452975,
           "win_distribution": [
             {
-              "wins": 4,
-              "prob": 0.109189
-            },
-            {
               "wins": 5,
-              "prob": 0.511815
+              "prob": 0.520359
             },
             {
               "wins": 6,
-              "prob": 0.378996
+              "prob": 0.479641
             }
           ],
           "remaining_games": [
-            {
-              "id": 401862842,
-              "start_date": "2026-11-28T17:00:00.000Z",
-              "opponent": "Charlotte",
-              "home_away": "away",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.79016593664508,
-              "p_win_pct": "79%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            },
             {
               "id": 401862844,
               "start_date": "2026-12-12T20:00:00.000Z",
@@ -3935,24 +3903,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401862842,
+              "start_date": "2026-11-28T17:00:00.000Z",
+              "opponent": "Charlotte",
+              "home_away": "away",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.79016593664508,
+              "p_win_pct": "79%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 4,
+          "banked_wins": 5,
           "banked_losses": 6,
-          "floor": -3.5,
+          "floor": -2.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 1,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 10,
-            "actual_wins": 4,
-            "expected_wins": 4.56,
-            "delta": -0.56,
-            "state": "behind"
+            "banked_games": 11,
+            "actual_wins": 5,
+            "expected_wins": 5.35,
+            "delta": -0.35,
+            "state": "on_pace"
           },
-          "expected_delta_display": "-2.2"
+          "expected_delta_display": "-2.0"
         },
         {
           "team": "Ohio State",
@@ -3960,32 +3944,15 @@
           "line": 9.5,
           "direction": "O",
           "p_beat_line": 0.0,
-          "expected_delta": -1.6732218921628608,
-          "expected_final_wins": 7.826778107837139,
+          "expected_delta": -1.5,
+          "expected_final_wins": 8.0,
           "win_distribution": [
             {
-              "wins": 7,
-              "prob": 0.173222
-            },
-            {
               "wins": 8,
-              "prob": 0.826778
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401858540,
-              "start_date": "2026-11-28T17:00:00.000Z",
-              "opponent": "Michigan",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.8267781078371397,
-              "p_win_pct": "83%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401858432,
@@ -4162,57 +4129,56 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401858540,
+              "start_date": "2026-11-28T17:00:00.000Z",
+              "opponent": "Michigan",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.8267781078371397,
+              "p_win_pct": "83%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 7,
+          "banked_wins": 8,
           "banked_losses": 4,
-          "floor": -2.5,
+          "floor": -1.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 7,
-            "expected_wins": 7.76,
-            "delta": -0.76,
+            "banked_games": 12,
+            "actual_wins": 8,
+            "expected_wins": 8.58,
+            "delta": -0.58,
             "state": "behind"
           },
-          "expected_delta_display": "-1.7"
+          "expected_delta_display": "-1.5"
         },
         {
           "team": "Miami",
           "conference": "ACC",
           "line": 10.5,
           "direction": "U",
-          "p_beat_line": 0.062321,
-          "expected_delta": -0.4376791102009001,
-          "expected_final_wins": 10.9376791102009,
+          "p_beat_line": 0.0,
+          "expected_delta": -0.5,
+          "expected_final_wins": 11.0,
           "win_distribution": [
             {
-              "wins": 10,
-              "prob": 0.062321
-            },
-            {
               "wins": 11,
-              "prob": 0.937679
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401858311,
-              "start_date": "2026-11-28T17:00:00.000Z",
-              "opponent": "Boston College",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.9376791102009009,
-              "p_win_pct": "94%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401858206,
@@ -4389,24 +4355,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401858311,
+              "start_date": "2026-11-28T17:00:00.000Z",
+              "opponent": "Boston College",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.9376791102009009,
+              "p_win_pct": "94%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 10,
+          "banked_wins": 11,
           "banked_losses": 1,
           "floor": -0.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 10,
-            "expected_wins": 8.55,
-            "delta": 1.45,
+            "banked_games": 12,
+            "actual_wins": 11,
+            "expected_wins": 9.49,
+            "delta": 1.51,
             "state": "ahead"
           },
-          "expected_delta_display": "-0.4"
+          "expected_delta_display": "-0.5"
         },
         {
           "team": "Kentucky",
@@ -4414,32 +4396,15 @@
           "line": 4.5,
           "direction": "O",
           "p_beat_line": 1.0,
-          "expected_delta": 2.895985114350501,
-          "expected_final_wins": 7.395985114350501,
+          "expected_delta": 3.5,
+          "expected_final_wins": 8.0,
           "win_distribution": [
             {
-              "wins": 7,
-              "prob": 0.604015
-            },
-            {
               "wins": 8,
-              "prob": 0.395985
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401856761,
-              "start_date": "2026-11-28T17:00:00.000Z",
-              "opponent": "Louisville",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.3959851143505012,
-              "p_win_pct": "40%",
-              "bucket": "toss_up",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401856659,
@@ -4616,24 +4581,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401856761,
+              "start_date": "2026-11-28T17:00:00.000Z",
+              "opponent": "Louisville",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.3959851143505012,
+              "p_win_pct": "40%",
+              "bucket": "toss_up",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 7,
+          "banked_wins": 8,
           "banked_losses": 4,
-          "floor": 2.5,
+          "floor": 3.5,
           "outlook": {
             "likely_wins": 0,
-            "toss_ups": 1,
+            "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 7,
-            "expected_wins": 5.52,
-            "delta": 1.48,
+            "banked_games": 12,
+            "actual_wins": 8,
+            "expected_wins": 5.91,
+            "delta": 2.09,
             "state": "ahead"
           },
-          "expected_delta_display": "+2.9"
+          "expected_delta_display": "+3.5"
         }
       ],
       "rank": 5
@@ -4641,49 +4622,32 @@
     {
       "manager_id": "matt_m",
       "display_name": "Matt Merlene",
-      "expected_total": -1.9716753991519917,
+      "expected_total": -2.0,
       "expected_total_display": "-2.0",
-      "expected_total_prior": -1.478007566830847,
-      "expected_total_move": -0.49366783232114475,
-      "expected_total_move_display": "-0.5",
-      "p05": -3.0,
+      "expected_total_prior": -1.9716753991519917,
+      "expected_total_move": -0.028324600848008252,
+      "expected_total_move_display": "0.0",
+      "p05": -2.0,
       "p50": -2.0,
-      "p95": -1.0,
+      "p95": -2.0,
       "p_win_pool": 0.0,
-      "floor": -4.0,
+      "floor": -2.0,
       "picks": [
         {
           "team": "Texas Tech",
           "conference": "Big 12",
           "line": 10.5,
           "direction": "U",
-          "p_beat_line": 0.240827,
-          "expected_delta": -0.25917250611009734,
-          "expected_final_wins": 10.759172506110097,
+          "p_beat_line": 0.0,
+          "expected_delta": -0.5,
+          "expected_final_wins": 11.0,
           "win_distribution": [
             {
-              "wins": 10,
-              "prob": 0.240827
-            },
-            {
               "wins": 11,
-              "prob": 0.759173
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401856879,
-              "start_date": "2026-11-27T01:00:00.000Z",
-              "opponent": "TCU",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.7591725061100971,
-              "p_win_pct": "76%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401856770,
@@ -4860,24 +4824,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401856879,
+              "start_date": "2026-11-27T01:00:00.000Z",
+              "opponent": "TCU",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.7591725061100971,
+              "p_win_pct": "76%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 10,
+          "banked_wins": 11,
           "banked_losses": 1,
           "floor": -0.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 10,
-            "expected_wins": 8.37,
-            "delta": 1.63,
+            "banked_games": 12,
+            "actual_wins": 11,
+            "expected_wins": 9.13,
+            "delta": 1.87,
             "state": "ahead"
           },
-          "expected_delta_display": "-0.3"
+          "expected_delta_display": "-0.5"
         },
         {
           "team": "North Carolina",
@@ -4885,32 +4865,15 @@
           "line": 4.5,
           "direction": "U",
           "p_beat_line": 0.0,
-          "expected_delta": -1.1852009766653158,
-          "expected_final_wins": 5.685200976665316,
+          "expected_delta": -1.5,
+          "expected_final_wins": 6.0,
           "win_distribution": [
             {
-              "wins": 5,
-              "prob": 0.314799
-            },
-            {
               "wins": 6,
-              "prob": 0.685201
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401858313,
-              "start_date": "2026-11-28T17:00:00.000Z",
-              "opponent": "NC State",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.6852009766653157,
-              "p_win_pct": "69%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401856766,
@@ -5087,24 +5050,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401858313,
+              "start_date": "2026-11-28T17:00:00.000Z",
+              "opponent": "NC State",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.6852009766653157,
+              "p_win_pct": "69%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 5,
+          "banked_wins": 6,
           "banked_losses": 6,
           "floor": -1.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 5,
-            "expected_wins": 5.0,
-            "delta": -0.0,
+            "banked_games": 12,
+            "actual_wins": 6,
+            "expected_wins": 5.69,
+            "delta": 0.31,
             "state": "on_pace"
           },
-          "expected_delta_display": "-1.2"
+          "expected_delta_display": "-1.5"
         },
         {
           "team": "Vanderbilt",
@@ -5112,32 +5091,15 @@
           "line": 5.5,
           "direction": "U",
           "p_beat_line": 1.0,
-          "expected_delta": 1.3102832721838995,
-          "expected_final_wins": 4.1897167278161005,
+          "expected_delta": 1.5,
+          "expected_final_wins": 4.0,
           "win_distribution": [
             {
               "wins": 4,
-              "prob": 0.810283
-            },
-            {
-              "wins": 5,
-              "prob": 0.189717
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401856765,
-              "start_date": "2026-11-29T00:00:00.000Z",
-              "opponent": "Tennessee",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.1897167278161003,
-              "p_win_pct": "19%",
-              "bucket": "likely_loss",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401856669,
@@ -5314,24 +5276,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401856765,
+              "start_date": "2026-11-29T00:00:00.000Z",
+              "opponent": "Tennessee",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "L",
+              "completed": true,
+              "p_win": 0.1897167278161003,
+              "p_win_pct": "19%",
+              "bucket": "likely_loss",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
           "banked_wins": 4,
-          "banked_losses": 7,
-          "floor": 0.5,
+          "banked_losses": 8,
+          "floor": 1.5,
           "outlook": {
             "likely_wins": 0,
             "toss_ups": 0,
-            "likely_losses": 1
+            "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
+            "banked_games": 12,
             "actual_wins": 4,
-            "expected_wins": 4.48,
-            "delta": -0.48,
-            "state": "on_pace"
+            "expected_wins": 4.67,
+            "delta": -0.67,
+            "state": "behind"
           },
-          "expected_delta_display": "+1.3"
+          "expected_delta_display": "+1.5"
         },
         {
           "team": "Penn State",
@@ -5339,32 +5317,15 @@
           "line": 8.5,
           "direction": "O",
           "p_beat_line": 0.0,
-          "expected_delta": -1.8375851885604781,
-          "expected_final_wins": 6.662414811439522,
+          "expected_delta": -1.5,
+          "expected_final_wins": 7.0,
           "win_distribution": [
             {
-              "wins": 6,
-              "prob": 0.337585
-            },
-            {
               "wins": 7,
-              "prob": 0.662415
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401858539,
-              "start_date": "2026-11-28T20:30:00.000Z",
-              "opponent": "Maryland",
-              "home_away": "away",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.6624148114395215,
-              "p_win_pct": "66%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401858434,
@@ -5541,24 +5502,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401858539,
+              "start_date": "2026-11-28T20:30:00.000Z",
+              "opponent": "Maryland",
+              "home_away": "away",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.6624148114395215,
+              "p_win_pct": "66%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 6,
+          "banked_wins": 7,
           "banked_losses": 5,
-          "floor": -2.5,
+          "floor": -1.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 6,
-            "expected_wins": 7.68,
-            "delta": -1.68,
+            "banked_games": 12,
+            "actual_wins": 7,
+            "expected_wins": 8.34,
+            "delta": -1.34,
             "state": "behind"
           },
-          "expected_delta_display": "-1.8"
+          "expected_delta_display": "-1.5"
         }
       ],
       "rank": 6
@@ -5566,49 +5543,32 @@
     {
       "manager_id": "zach",
       "display_name": "Zach",
-      "expected_total": -4.127875689478491,
-      "expected_total_display": "-4.1",
-      "expected_total_prior": -3.2534223539994427,
-      "expected_total_move": -0.874453335479048,
-      "expected_total_move_display": "-0.9",
+      "expected_total": -6.0,
+      "expected_total_display": "-6.0",
+      "expected_total_prior": -4.127875689478491,
+      "expected_total_move": -1.8721243105215093,
+      "expected_total_move_display": "-1.9",
       "p05": -6.0,
-      "p50": -4.0,
-      "p95": -3.0,
+      "p50": -6.0,
+      "p95": -6.0,
       "p_win_pool": 0.0,
-      "floor": -7.0,
+      "floor": -6.0,
       "picks": [
         {
           "team": "Virginia Tech",
           "conference": "ACC",
           "line": 6.5,
           "direction": "O",
-          "p_beat_line": 0.569909,
-          "expected_delta": 0.06990939137771246,
-          "expected_final_wins": 6.5699093913777125,
+          "p_beat_line": 0.0,
+          "expected_delta": -0.5,
+          "expected_final_wins": 6.0,
           "win_distribution": [
             {
               "wins": 6,
-              "prob": 0.430091
-            },
-            {
-              "wins": 7,
-              "prob": 0.569909
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401858317,
-              "start_date": "2026-11-28T20:00:00.000Z",
-              "opponent": "Virginia",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.5699093913777123,
-              "p_win_pct": "57%",
-              "bucket": "toss_up",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401858211,
@@ -5785,24 +5745,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401858317,
+              "start_date": "2026-11-28T20:00:00.000Z",
+              "opponent": "Virginia",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "L",
+              "completed": true,
+              "p_win": 0.5699093913777123,
+              "p_win_pct": "57%",
+              "bucket": "toss_up",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
           "banked_wins": 6,
-          "banked_losses": 5,
+          "banked_losses": 6,
           "floor": -0.5,
           "outlook": {
             "likely_wins": 0,
-            "toss_ups": 1,
+            "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
+            "banked_games": 12,
             "actual_wins": 6,
-            "expected_wins": 6.59,
-            "delta": -0.59,
+            "expected_wins": 7.16,
+            "delta": -1.16,
             "state": "behind"
           },
-          "expected_delta_display": "+0.1"
+          "expected_delta_display": "-0.5"
         },
         {
           "team": "LSU",
@@ -5810,32 +5786,15 @@
           "line": 8.5,
           "direction": "O",
           "p_beat_line": 0.0,
-          "expected_delta": -1.6931563987862797,
-          "expected_final_wins": 6.80684360121372,
+          "expected_delta": -1.5,
+          "expected_final_wins": 7.0,
           "win_distribution": [
             {
-              "wins": 6,
-              "prob": 0.193156
-            },
-            {
               "wins": 7,
-              "prob": 0.806844
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401856758,
-              "start_date": "2026-11-28T17:45:00.000Z",
-              "opponent": "Arkansas",
-              "home_away": "away",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.80684360121372,
-              "p_win_pct": "81%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401856660,
@@ -6012,24 +5971,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401856758,
+              "start_date": "2026-11-28T17:45:00.000Z",
+              "opponent": "Arkansas",
+              "home_away": "away",
+              "week": 13,
+              "neutral": false,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.80684360121372,
+              "p_win_pct": "81%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 6,
+          "banked_wins": 7,
           "banked_losses": 5,
-          "floor": -2.5,
+          "floor": -1.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 6,
-            "expected_wins": 7.92,
-            "delta": -1.92,
+            "banked_games": 12,
+            "actual_wins": 7,
+            "expected_wins": 8.72,
+            "delta": -1.72,
             "state": "behind"
           },
-          "expected_delta_display": "-1.7"
+          "expected_delta_display": "-1.5"
         },
         {
           "team": "SMU",
@@ -6037,32 +6012,15 @@
           "line": 8.5,
           "direction": "O",
           "p_beat_line": 0.0,
-          "expected_delta": -0.7223797390276632,
-          "expected_final_wins": 7.777620260972337,
+          "expected_delta": -1.5,
+          "expected_final_wins": 7.0,
           "win_distribution": [
             {
               "wins": 7,
-              "prob": 0.22238
-            },
-            {
-              "wins": 8,
-              "prob": 0.77762
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401858316,
-              "start_date": "2026-11-28T20:30:00.000Z",
-              "opponent": "Stanford",
-              "home_away": "away",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.7776202609723368,
-              "p_win_pct": "78%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401858212,
@@ -6239,24 +6197,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401858316,
+              "start_date": "2026-11-28T20:30:00.000Z",
+              "opponent": "Stanford",
+              "home_away": "away",
+              "week": 13,
+              "neutral": false,
+              "result": "L",
+              "completed": true,
+              "p_win": 0.7776202609723368,
+              "p_win_pct": "78%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
           "banked_wins": 7,
-          "banked_losses": 4,
+          "banked_losses": 5,
           "floor": -1.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
+            "banked_games": 12,
             "actual_wins": 7,
-            "expected_wins": 7.14,
-            "delta": -0.14,
-            "state": "on_pace"
+            "expected_wins": 7.91,
+            "delta": -0.91,
+            "state": "behind"
           },
-          "expected_delta_display": "-0.7"
+          "expected_delta_display": "-1.5"
         },
         {
           "team": "Oregon",
@@ -6264,32 +6238,15 @@
           "line": 10.5,
           "direction": "O",
           "p_beat_line": 0.0,
-          "expected_delta": -1.7822489430422603,
-          "expected_final_wins": 8.71775105695774,
+          "expected_delta": -2.5,
+          "expected_final_wins": 8.0,
           "win_distribution": [
             {
               "wins": 8,
-              "prob": 0.282249
-            },
-            {
-              "wins": 9,
-              "prob": 0.717751
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401858541,
-              "start_date": "2026-11-29T00:30:00.000Z",
-              "opponent": "Washington",
-              "home_away": "home",
-              "week": 13,
-              "neutral": false,
-              "p_win": 0.71775105695774,
-              "p_win_pct": "72%",
-              "bucket": "likely_win",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401858433,
@@ -6466,24 +6423,40 @@
               "forecast_captured_at": "2026-11-15T14:40:39.708810+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401858541,
+              "start_date": "2026-11-29T00:30:00.000Z",
+              "opponent": "Washington",
+              "home_away": "home",
+              "week": 13,
+              "neutral": false,
+              "result": "L",
+              "completed": true,
+              "p_win": 0.71775105695774,
+              "p_win_pct": "72%",
+              "bucket": "likely_win",
+              "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
           "banked_wins": 8,
-          "banked_losses": 3,
+          "banked_losses": 4,
           "floor": -2.5,
           "outlook": {
-            "likely_wins": 1,
+            "likely_wins": 0,
             "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
+            "banked_games": 12,
             "actual_wins": 8,
-            "expected_wins": 7.0,
-            "delta": 1.0,
-            "state": "ahead"
+            "expected_wins": 7.72,
+            "delta": 0.28,
+            "state": "on_pace"
           },
-          "expected_delta_display": "-1.8"
+          "expected_delta_display": "-2.5"
         }
       ],
       "rank": 7
