@@ -1,0 +1,9 @@
+The family pool this week serves up a classic tale of divergence between Devin and Rachel, with Auburn in the starring role. Devin, who sided with optimism on Auburn's chances, took the over at 6.5 wins. It's a decision that's rewarded him with a clinched position and a banked delta of 1.5, as the Tigers have outpaced expectations. This clinch keeps Devin in second place, just one game behind the leader, Holly. It's a position he can be proud of, considering the gap to the leader remains at a manageable one game.
+
+Rachel, on the other hand, has experienced the other side of the coin. Holding the under on the same Auburn line, she's found herself submerged with a delta of -1.5. Her faith in Auburn's limitations has fallen short, leaving her trailing at the bottom of the standings, a daunting seven games behind Holly. Living on the bayou, Rachel knows what it's like to face floodwaters, but this Auburn pick has left her truly underwater in the metaphorical sense. 
+
+Elsewhere, Holly remains atop the standings but feels the weight of her dead Georgia under pick pulling her down. Georgia's latest victory against Texas ended any hope for that under, costing her a full game of ceiling and reinforcing the dead status of the pick. Such is the nature of this game—one day you're on solid ground, the next you're checking your ankles for signs of water.
+
+This week's heartbreak belongs to John and his Miami over. Miami's narrow loss to Wake Forest by just three points at a neutral site was enough to send John's chances spiraling, costing him a game of ceiling in the process. It's a bitter pill to swallow when the margin is so slim, and the pick now sits dead in the water. Such are the trials of our weekly pool, where every point counts and every loss stings just a bit more.
+
+That's the column. Don't take the points personally. They were always going to be exactly what they are.

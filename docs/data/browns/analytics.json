@@ -3,14 +3,14 @@
     "group_id": "browns",
     "season": 2026,
     "as_of_week": null,
-    "generated_at": "2026-11-29T16:09:57.174177+00:00",
+    "generated_at": "2026-12-06T16:18:04.121249+00:00",
     "pace_stale": false,
     "scoring_metric": "pace",
-    "cache_fetched_at": "2026-11-29T16:09:56.947815+00:00"
+    "cache_fetched_at": "2026-12-06T16:18:03.812800+00:00"
   },
   "race": {
     "board": "projection",
-    "prior_week": 12,
+    "prior_week": 13,
     "leader_id": "todd",
     "managers": [
       {
@@ -66,10 +66,10 @@
         "display_name": "Matt Hauck",
         "rank": 5,
         "banked_total": -1.0,
-        "expected_total": -0.5203591075470246,
+        "expected_total": -0.5111092824828374,
         "floor": -1.0,
         "ceiling": 0.0,
-        "gap_to_leader": 5.52,
+        "gap_to_leader": 5.51,
         "ceiling_remaining": 1.0,
         "week_move": 0
       },
@@ -101,14 +101,14 @@
   },
   "championship_odds": {
     "board": "projection",
-    "prior_week": 12,
+    "prior_week": 13,
     "available": true,
     "managers": [
       {
         "manager_id": "todd",
         "display_name": "Todd",
         "p_win_pool": 1.0,
-        "week_move": 0.07565,
+        "week_move": 0.0,
         "draft_p_win_pool": 0.194152,
         "draft_move": 0.805848
       },
@@ -132,7 +132,7 @@
         "manager_id": "josh",
         "display_name": "Josh",
         "p_win_pool": 0.0,
-        "week_move": -0.00015,
+        "week_move": 0.0,
         "draft_p_win_pool": 0.185763,
         "draft_move": -0.185763
       },
@@ -140,7 +140,7 @@
         "manager_id": "mark",
         "display_name": "Mark",
         "p_win_pool": 0.0,
-        "week_move": -0.0755,
+        "week_move": 0.0,
         "draft_p_win_pool": 0.099585,
         "draft_move": -0.099585
       },
@@ -337,7 +337,7 @@
             "conference": "American",
             "line": 7.5,
             "direction": "O",
-            "delta": -2.0203591075470246
+            "delta": -2.0111092824828374
           }
         ]
       },
@@ -766,7 +766,7 @@
         "manager_id": "hauck",
         "display_name": "Matt Hauck",
         "banked_total": -1.0,
-        "expected_total": -0.5203591075470246,
+        "expected_total": -0.5111092824828374,
         "absolute_total": 8.0,
         "picks": [
           {
@@ -775,7 +775,7 @@
             "line": 7.5,
             "direction": "O",
             "banked_delta": -2.5,
-            "expected_delta": -2.0203591075470246,
+            "expected_delta": -2.0111092824828374,
             "floor": -2.5,
             "ceiling": -1.5,
             "status": "DEAD",
@@ -950,88 +950,88 @@
   "race_story": {
     "board": "projection",
     "available": true,
-    "prior_week": 12,
+    "prior_week": 13,
     "managers": [
       {
-        "manager_id": "todd",
-        "display_name": "Todd",
+        "manager_id": "bryan",
+        "display_name": "Bryan",
         "basis": "week",
-        "odds_change": 0.07565,
-        "pace_change": 0.29232233961449783,
+        "odds_change": 0.0,
+        "pace_change": 0.0,
         "drivers": [
           {
-            "team": "Iowa State",
+            "team": "Kent State",
             "direction": "O",
-            "line": 4.5,
-            "before": 0.99259313446783,
-            "now": 1.5,
-            "change": 0.51
+            "line": 3.5,
+            "before": -0.5,
+            "now": -0.5,
+            "change": 0.0
+          },
+          {
+            "team": "Michigan",
+            "direction": "U",
+            "line": 8.5,
+            "before": 2.5,
+            "now": 2.5,
+            "change": 0.0
           },
           {
             "team": "South Florida",
-            "direction": "U",
-            "line": 8.5,
-            "before": 1.711064878986174,
-            "now": 1.5,
-            "change": -0.21
-          },
-          {
-            "team": "Boise State",
             "direction": "O",
-            "line": 7.5,
-            "before": 2.340138542363409,
-            "now": 2.5,
-            "change": 0.16
+            "line": 8.5,
+            "before": -1.5,
+            "now": -1.5,
+            "change": 0.0
           },
           {
-            "team": "James Madison",
+            "team": "Texas",
             "direction": "U",
-            "line": 8.5,
-            "before": -0.33611889543191076,
+            "line": 9.5,
+            "before": -0.5,
             "now": -0.5,
-            "change": -0.16
+            "change": 0.0
           }
         ],
-        "movement_summary": "Pace moved +0.3 wins."
+        "movement_summary": "Pace moved 0.0 wins."
       },
       {
-        "manager_id": "mark",
-        "display_name": "Mark",
+        "manager_id": "hauck",
+        "display_name": "Matt Hauck",
         "basis": "week",
-        "odds_change": -0.0755,
-        "pace_change": 0.039550355654562885,
+        "odds_change": 0.0,
+        "pace_change": 0.009249825064187256,
         "drivers": [
           {
-            "team": "Maryland",
-            "direction": "U",
-            "line": 5.5,
-            "before": 1.1624148114395219,
-            "now": 1.5,
-            "change": 0.34
-          },
-          {
-            "team": "Duke",
+            "team": "Navy",
             "direction": "O",
-            "line": 5.5,
-            "before": 1.7476638011390717,
-            "now": 1.5,
-            "change": -0.25
+            "line": 7.5,
+            "before": -2.0203591075470246,
+            "now": -2.0111092824828374,
+            "change": 0.01
           },
           {
-            "team": "Notre Dame",
-            "direction": "U",
-            "line": 11.5,
-            "before": 0.6436640489054373,
-            "now": 0.5,
-            "change": -0.14
-          },
-          {
-            "team": "Indiana",
+            "team": "Kentucky",
             "direction": "O",
+            "line": 4.5,
+            "before": 3.5,
+            "now": 3.5,
+            "change": 0.0
+          },
+          {
+            "team": "Miami",
+            "direction": "U",
             "line": 10.5,
-            "before": -0.5932930171385937,
+            "before": -0.5,
             "now": -0.5,
-            "change": 0.09
+            "change": 0.0
+          },
+          {
+            "team": "Ohio State",
+            "direction": "O",
+            "line": 9.5,
+            "before": -1.5,
+            "now": -1.5,
+            "change": 0.0
           }
         ],
         "movement_summary": "Pace moved 0.0 wins."
@@ -1040,166 +1040,166 @@
         "manager_id": "josh",
         "display_name": "Josh",
         "basis": "week",
-        "odds_change": -0.00015,
-        "pace_change": 0.6104173929223515,
+        "odds_change": 0.0,
+        "pace_change": 0.0,
         "drivers": [
           {
-            "team": "Stanford",
-            "direction": "O",
-            "line": 3.5,
-            "before": 2.722379739027663,
-            "now": 3.5,
-            "change": 0.78
+            "team": "BYU",
+            "direction": "U",
+            "line": 8.5,
+            "before": -1.5,
+            "now": -1.5,
+            "change": 0.0
           },
           {
             "team": "Florida",
             "direction": "U",
             "line": 7.5,
-            "before": 0.06809280951264629,
+            "before": -0.5,
             "now": -0.5,
-            "change": -0.57
+            "change": 0.0
+          },
+          {
+            "team": "Stanford",
+            "direction": "O",
+            "line": 3.5,
+            "before": 3.5,
+            "now": 3.5,
+            "change": 0.0
           },
           {
             "team": "Virginia",
             "direction": "O",
             "line": 7.5,
-            "before": -1.0699093913777125,
+            "before": -0.5,
             "now": -0.5,
-            "change": 0.57
-          },
-          {
-            "team": "BYU",
-            "direction": "U",
-            "line": 8.5,
-            "before": -1.3309805500849485,
-            "now": -1.5,
-            "change": -0.17
+            "change": 0.0
           }
         ],
-        "movement_summary": "Pace moved +0.6 wins."
+        "movement_summary": "Pace moved 0.0 wins."
       },
       {
-        "manager_id": "bryan",
-        "display_name": "Bryan",
+        "manager_id": "mark",
+        "display_name": "Mark",
         "basis": "week",
         "odds_change": 0.0,
-        "pace_change": -0.25900032136934215,
+        "pace_change": 0.0,
         "drivers": [
           {
-            "team": "Kent State",
+            "team": "Duke",
             "direction": "O",
-            "line": 3.5,
-            "before": -0.15575744116241008,
-            "now": -0.5,
-            "change": -0.34
+            "line": 5.5,
+            "before": 1.5,
+            "now": 1.5,
+            "change": 0.0
           },
           {
-            "team": "Texas",
-            "direction": "U",
-            "line": 9.5,
-            "before": -0.20095546631921302,
-            "now": -0.5,
-            "change": -0.3
-          },
-          {
-            "team": "South Florida",
+            "team": "Indiana",
             "direction": "O",
-            "line": 8.5,
-            "before": -1.711064878986174,
-            "now": -1.5,
-            "change": 0.21
-          },
-          {
-            "team": "Michigan",
-            "direction": "U",
-            "line": 8.5,
-            "before": 2.3267781078371392,
-            "now": 2.5,
-            "change": 0.17
-          }
-        ],
-        "movement_summary": "Pace moved -0.3 wins."
-      },
-      {
-        "manager_id": "hauck",
-        "display_name": "Matt Hauck",
-        "basis": "week",
-        "odds_change": 0.0,
-        "pace_change": 0.9247499513681801,
-        "drivers": [
-          {
-            "team": "Kentucky",
-            "direction": "O",
-            "line": 4.5,
-            "before": 2.895985114350501,
-            "now": 3.5,
-            "change": 0.6
-          },
-          {
-            "team": "Navy",
-            "direction": "O",
-            "line": 7.5,
-            "before": -2.230193170901945,
-            "now": -2.0203591075470246,
-            "change": 0.21
-          },
-          {
-            "team": "Ohio State",
-            "direction": "O",
-            "line": 9.5,
-            "before": -1.6732218921628608,
-            "now": -1.5,
-            "change": 0.17
-          },
-          {
-            "team": "Miami",
-            "direction": "U",
             "line": 10.5,
-            "before": -0.4376791102009001,
+            "before": -0.5,
             "now": -0.5,
-            "change": -0.06
+            "change": 0.0
+          },
+          {
+            "team": "Maryland",
+            "direction": "U",
+            "line": 5.5,
+            "before": 1.5,
+            "now": 1.5,
+            "change": 0.0
+          },
+          {
+            "team": "Notre Dame",
+            "direction": "U",
+            "line": 11.5,
+            "before": 0.5,
+            "now": 0.5,
+            "change": 0.0
           }
         ],
-        "movement_summary": "Pace moved +0.9 wins."
+        "movement_summary": "Pace moved 0.0 wins."
       },
       {
         "manager_id": "matt_m",
         "display_name": "Matt Merlene",
         "basis": "week",
         "odds_change": 0.0,
-        "pace_change": -0.028324600848008252,
+        "pace_change": 0.0,
         "drivers": [
-          {
-            "team": "Penn State",
-            "direction": "O",
-            "line": 8.5,
-            "before": -1.8375851885604781,
-            "now": -1.5,
-            "change": 0.34
-          },
           {
             "team": "North Carolina",
             "direction": "U",
             "line": 4.5,
-            "before": -1.1852009766653158,
+            "before": -1.5,
             "now": -1.5,
-            "change": -0.31
+            "change": 0.0
+          },
+          {
+            "team": "Penn State",
+            "direction": "O",
+            "line": 8.5,
+            "before": -1.5,
+            "now": -1.5,
+            "change": 0.0
           },
           {
             "team": "Texas Tech",
             "direction": "U",
             "line": 10.5,
-            "before": -0.25917250611009734,
+            "before": -0.5,
             "now": -0.5,
-            "change": -0.24
+            "change": 0.0
           },
           {
             "team": "Vanderbilt",
             "direction": "U",
             "line": 5.5,
-            "before": 1.3102832721838995,
+            "before": 1.5,
             "now": 1.5,
-            "change": 0.19
+            "change": 0.0
+          }
+        ],
+        "movement_summary": "Pace moved 0.0 wins."
+      },
+      {
+        "manager_id": "todd",
+        "display_name": "Todd",
+        "basis": "week",
+        "odds_change": 0.0,
+        "pace_change": 0.0,
+        "drivers": [
+          {
+            "team": "Boise State",
+            "direction": "O",
+            "line": 7.5,
+            "before": 2.5,
+            "now": 2.5,
+            "change": 0.0
+          },
+          {
+            "team": "Iowa State",
+            "direction": "O",
+            "line": 4.5,
+            "before": 1.5,
+            "now": 1.5,
+            "change": 0.0
+          },
+          {
+            "team": "James Madison",
+            "direction": "U",
+            "line": 8.5,
+            "before": -0.5,
+            "now": -0.5,
+            "change": 0.0
+          },
+          {
+            "team": "South Florida",
+            "direction": "U",
+            "line": 8.5,
+            "before": 1.5,
+            "now": 1.5,
+            "change": 0.0
           }
         ],
         "movement_summary": "Pace moved 0.0 wins."
@@ -1209,42 +1209,42 @@
         "display_name": "Zach",
         "basis": "week",
         "odds_change": 0.0,
-        "pace_change": -1.8721243105215093,
+        "pace_change": 0.0,
         "drivers": [
           {
-            "team": "SMU",
+            "team": "LSU",
             "direction": "O",
             "line": 8.5,
-            "before": -0.7223797390276632,
+            "before": -1.5,
             "now": -1.5,
-            "change": -0.78
+            "change": 0.0
           },
           {
             "team": "Oregon",
             "direction": "O",
             "line": 10.5,
-            "before": -1.7822489430422603,
+            "before": -2.5,
             "now": -2.5,
-            "change": -0.72
+            "change": 0.0
+          },
+          {
+            "team": "SMU",
+            "direction": "O",
+            "line": 8.5,
+            "before": -1.5,
+            "now": -1.5,
+            "change": 0.0
           },
           {
             "team": "Virginia Tech",
             "direction": "O",
             "line": 6.5,
-            "before": 0.06990939137771246,
+            "before": -0.5,
             "now": -0.5,
-            "change": -0.57
-          },
-          {
-            "team": "LSU",
-            "direction": "O",
-            "line": 8.5,
-            "before": -1.6931563987862797,
-            "now": -1.5,
-            "change": 0.19
+            "change": 0.0
           }
         ],
-        "movement_summary": "Pace moved -1.9 wins."
+        "movement_summary": "Pace moved 0.0 wins."
       }
     ],
     "note": "Pick changes are changes in expected final points, not an additive explanation of championship probability. Results, ratings, and model updates can all contribute.",
@@ -1641,8 +1641,8 @@
         "remaining_games": 1,
         "compared_games": 1,
         "unrated_games": 0,
-        "schedule_win_change": -0.009,
-        "opponent_rating_change": 0.5,
+        "schedule_win_change": -0.011,
+        "opponent_rating_change": 0.6,
         "direction": "harder",
         "owners": [
           {
@@ -1650,7 +1650,7 @@
             "display_name": "Matt Hauck",
             "direction": "O",
             "line": 7.5,
-            "expected_points_change": -0.009,
+            "expected_points_change": -0.011,
             "effect": "hurts"
           }
         ],
@@ -1663,11 +1663,11 @@
             "week": 15,
             "neutral": true,
             "draft_rating": -2.4,
-            "current_rating": -1.9,
-            "rating_change": 0.5,
+            "current_rating": -1.8,
+            "rating_change": 0.6,
             "draft_p_win": 0.566274,
-            "schedule_only_p_win": 0.557156,
-            "win_change": -0.0091
+            "schedule_only_p_win": 0.555328,
+            "win_change": -0.0109
           }
         ]
       },
@@ -2217,7 +2217,7 @@
         "week": 15,
         "home_away": "away",
         "neutral": true,
-        "p_team_win": 0.479641,
+        "p_team_win": 0.488891,
         "impact": 0.0,
         "managers": [
           {
@@ -2236,9 +2236,9 @@
             "p_if_win": 0.0,
             "p_if_loss": 0.0,
             "swing": 0.0,
-            "pace_now": -0.5203591075470246,
-            "pace_if_win": -3.3306690738754696e-16,
-            "pace_if_loss": -1.0000000000000004
+            "pace_now": -0.5111092824828374,
+            "pace_if_win": 1.1102230246251565e-16,
+            "pace_if_loss": -0.9999999999999999
           },
           {
             "manager_id": "josh",
