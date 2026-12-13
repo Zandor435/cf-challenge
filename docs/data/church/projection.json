@@ -3,13 +3,13 @@
     "group_id": "church",
     "season": 2026,
     "as_of_week": null,
-    "generated_at": "2026-12-06T16:18:04.286723+00:00",
-    "cache_fetched_at": "2026-12-06T16:18:03.812800+00:00",
+    "generated_at": "2026-12-13T22:45:16.387184+00:00",
+    "cache_fetched_at": "2026-12-13T22:45:16.025204+00:00",
     "ratings_source": "SP+",
     "scoring_metric": "pace",
     "simulation_error": null,
-    "ratings_asof": "2026-12-06T16:18:03.812800+00:00",
-    "prior_week": 13,
+    "ratings_asof": "2026-12-13T22:45:16.025204+00:00",
+    "prior_week": 14,
     "pace_stale": false
   },
   "managers": [
@@ -1858,14 +1858,14 @@
     {
       "manager_id": "david",
       "display_name": "David",
-      "expected_total": 1.4888907175171626,
-      "expected_total_display": "+1.5",
-      "expected_total_prior": 1.4796408924529754,
-      "expected_total_move": 0.009249825064187256,
-      "expected_total_move_display": "0.0",
+      "expected_total": 1.0,
+      "expected_total_display": "+1.0",
+      "expected_total_prior": 1.4888907175171626,
+      "expected_total_move": -0.4888907175171626,
+      "expected_total_move_display": "-0.5",
       "p05": 1.0,
       "p50": 1.0,
-      "p95": 2.0,
+      "p95": 1.0,
       "p_win_pool": 0.0,
       "floor": 1.0,
       "picks": [
@@ -2327,32 +2327,15 @@
           "line": 7.5,
           "direction": "U",
           "p_beat_line": 1.0,
-          "expected_delta": 0.9888907175171626,
-          "expected_final_wins": 6.511109282482837,
+          "expected_delta": 0.5,
+          "expected_final_wins": 7.0,
           "win_distribution": [
             {
-              "wins": 6,
-              "prob": 0.488891
-            },
-            {
               "wins": 7,
-              "prob": 0.511109
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401862844,
-              "start_date": "2026-12-12T20:00:00.000Z",
-              "opponent": "Navy",
-              "home_away": "home",
-              "week": 15,
-              "neutral": true,
-              "p_win": 0.5111092824828375,
-              "p_win_pct": "51%",
-              "bucket": "toss_up",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401862701,
@@ -2529,24 +2512,40 @@
               "forecast_captured_at": "2026-11-22T15:12:50.618552+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401862844,
+              "start_date": "2026-12-12T20:00:00.000Z",
+              "opponent": "Navy",
+              "home_away": "home",
+              "week": 15,
+              "neutral": true,
+              "result": "W",
+              "completed": true,
+              "p_win": 0.5111092824828375,
+              "p_win_pct": "51%",
+              "bucket": "toss_up",
+              "forecast_captured_at": "2026-12-06T16:18:04.286723+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
-          "banked_wins": 6,
+          "banked_wins": 7,
           "banked_losses": 5,
           "floor": 0.5,
           "outlook": {
             "likely_wins": 0,
-            "toss_ups": 1,
+            "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
-            "actual_wins": 6,
-            "expected_wins": 5.97,
-            "delta": 0.03,
-            "state": "on_pace"
+            "banked_games": 12,
+            "actual_wins": 7,
+            "expected_wins": 6.48,
+            "delta": 0.52,
+            "state": "ahead"
           },
-          "expected_delta_display": "+1.0"
+          "expected_delta_display": "+0.5"
         },
         {
           "team": "Penn State",
@@ -3701,14 +3700,14 @@
     {
       "manager_id": "zach",
       "display_name": "Zach",
-      "expected_total": -1.5111092824828374,
-      "expected_total_display": "-1.5",
-      "expected_total_prior": -1.5203591075470246,
-      "expected_total_move": 0.009249825064187256,
-      "expected_total_move_display": "0.0",
+      "expected_total": -2.0,
+      "expected_total_display": "-2.0",
+      "expected_total_prior": -1.5111092824828374,
+      "expected_total_move": -0.4888907175171626,
+      "expected_total_move_display": "-0.5",
       "p05": -2.0,
       "p50": -2.0,
-      "p95": -1.0,
+      "p95": -2.0,
       "p_win_pool": 0.0,
       "floor": -2.0,
       "picks": [
@@ -4396,32 +4395,15 @@
           "line": 7.5,
           "direction": "O",
           "p_beat_line": 0.0,
-          "expected_delta": -2.0111092824828374,
-          "expected_final_wins": 5.488890717517163,
+          "expected_delta": -2.5,
+          "expected_final_wins": 5.0,
           "win_distribution": [
             {
               "wins": 5,
-              "prob": 0.511109
-            },
-            {
-              "wins": 6,
-              "prob": 0.488891
+              "prob": 1.0
             }
           ],
-          "remaining_games": [
-            {
-              "id": 401862844,
-              "start_date": "2026-12-12T20:00:00.000Z",
-              "opponent": "Army",
-              "home_away": "away",
-              "week": 15,
-              "neutral": true,
-              "p_win": 0.4888907175171625,
-              "p_win_pct": "49%",
-              "bucket": "toss_up",
-              "probability_estimated": false
-            }
-          ],
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401862696,
@@ -4598,24 +4580,40 @@
               "forecast_captured_at": "2026-11-22T15:12:50.618552+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401862844,
+              "start_date": "2026-12-12T20:00:00.000Z",
+              "opponent": "Army",
+              "home_away": "away",
+              "week": 15,
+              "neutral": true,
+              "result": "L",
+              "completed": true,
+              "p_win": 0.4888907175171625,
+              "p_win_pct": "49%",
+              "bucket": "toss_up",
+              "forecast_captured_at": "2026-12-06T16:18:04.286723+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
           "banked_wins": 5,
-          "banked_losses": 6,
+          "banked_losses": 7,
           "floor": -2.5,
           "outlook": {
             "likely_wins": 0,
-            "toss_ups": 1,
+            "toss_ups": 0,
             "likely_losses": 0
           },
           "pace": {
-            "banked_games": 11,
+            "banked_games": 12,
             "actual_wins": 5,
-            "expected_wins": 5.32,
-            "delta": -0.32,
-            "state": "on_pace"
+            "expected_wins": 5.81,
+            "delta": -0.81,
+            "state": "behind"
           },
-          "expected_delta_display": "-2.0"
+          "expected_delta_display": "-2.5"
         }
       ],
       "rank": 5

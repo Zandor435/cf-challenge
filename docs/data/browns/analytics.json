@@ -3,14 +3,14 @@
     "group_id": "browns",
     "season": 2026,
     "as_of_week": null,
-    "generated_at": "2026-12-06T16:18:04.121249+00:00",
+    "generated_at": "2026-12-13T22:45:16.270388+00:00",
     "pace_stale": false,
     "scoring_metric": "pace",
-    "cache_fetched_at": "2026-12-06T16:18:03.812800+00:00"
+    "cache_fetched_at": "2026-12-13T22:45:16.025204+00:00"
   },
   "race": {
     "board": "projection",
-    "prior_week": 13,
+    "prior_week": 14,
     "leader_id": "todd",
     "managers": [
       {
@@ -66,11 +66,11 @@
         "display_name": "Matt Hauck",
         "rank": 5,
         "banked_total": -1.0,
-        "expected_total": -0.5111092824828374,
+        "expected_total": -1.0,
         "floor": -1.0,
-        "ceiling": 0.0,
-        "gap_to_leader": 5.51,
-        "ceiling_remaining": 1.0,
+        "ceiling": -1.0,
+        "gap_to_leader": 6.0,
+        "ceiling_remaining": 0.0,
         "week_move": 0
       },
       {
@@ -101,7 +101,7 @@
   },
   "championship_odds": {
     "board": "projection",
-    "prior_week": 13,
+    "prior_week": 14,
     "available": true,
     "managers": [
       {
@@ -191,6 +191,15 @@
       }
     ],
     "bust": [
+      {
+        "manager_id": "hauck",
+        "display_name": "Matt Hauck",
+        "team": "Navy",
+        "conference": "American",
+        "line": 7.5,
+        "direction": "O",
+        "delta": -2.5
+      },
       {
         "manager_id": "zach",
         "display_name": "Zach",
@@ -337,7 +346,7 @@
             "conference": "American",
             "line": 7.5,
             "direction": "O",
-            "delta": -2.0111092824828374
+            "delta": -2.5
           }
         ]
       },
@@ -475,7 +484,7 @@
         "comparison": {
           "basis": "ceiling_vs_highest_floor",
           "my_field": "ceiling",
-          "my_value": 0.0,
+          "my_value": -1.0,
           "operator": "<",
           "other_manager_id": "todd",
           "other_display_name": "Todd",
@@ -766,7 +775,7 @@
         "manager_id": "hauck",
         "display_name": "Matt Hauck",
         "banked_total": -1.0,
-        "expected_total": -0.5111092824828374,
+        "expected_total": -1.0,
         "absolute_total": 8.0,
         "picks": [
           {
@@ -775,11 +784,11 @@
             "line": 7.5,
             "direction": "O",
             "banked_delta": -2.5,
-            "expected_delta": -2.0111092824828374,
+            "expected_delta": -2.5,
             "floor": -2.5,
-            "ceiling": -1.5,
+            "ceiling": -2.5,
             "status": "DEAD",
-            "games_remaining": 1,
+            "games_remaining": 0,
             "share_of_delta": 0.3125
           },
           {
@@ -950,7 +959,7 @@
   "race_story": {
     "board": "projection",
     "available": true,
-    "prior_week": 13,
+    "prior_week": 14,
     "managers": [
       {
         "manager_id": "bryan",
@@ -999,15 +1008,15 @@
         "display_name": "Matt Hauck",
         "basis": "week",
         "odds_change": 0.0,
-        "pace_change": 0.009249825064187256,
+        "pace_change": -0.4888907175171626,
         "drivers": [
           {
             "team": "Navy",
             "direction": "O",
             "line": 7.5,
-            "before": -2.0203591075470246,
-            "now": -2.0111092824828374,
-            "change": 0.01
+            "before": -2.0111092824828374,
+            "now": -2.5,
+            "change": -0.49
           },
           {
             "team": "Kentucky",
@@ -1034,7 +1043,7 @@
             "change": 0.0
           }
         ],
-        "movement_summary": "Pace moved 0.0 wins."
+        "movement_summary": "Pace moved -0.5 wins."
       },
       {
         "manager_id": "josh",
@@ -1250,312 +1259,15 @@
     "note": "Pick changes are changes in expected final points, not an additive explanation of championship probability. Results, ratings, and model updates can all contribute.",
     "results": [
       {
-        "manager_id": "zach",
-        "display_name": "Zach",
-        "team": "Oregon",
-        "opponent": "Washington",
-        "week": 13,
-        "result": "L",
-        "direction": "O",
-        "draft_p_win": 0.783959,
-        "points_surprise": -0.784
-      },
-      {
-        "manager_id": "zach",
-        "display_name": "Zach",
-        "team": "SMU",
-        "opponent": "Stanford",
-        "week": 13,
-        "result": "L",
-        "direction": "O",
-        "draft_p_win": 0.683601,
-        "points_surprise": -0.684
-      },
-      {
-        "manager_id": "josh",
-        "display_name": "Josh",
-        "team": "Stanford",
-        "opponent": "SMU",
-        "week": 13,
-        "result": "W",
-        "direction": "O",
-        "draft_p_win": 0.316399,
-        "points_surprise": 0.684
-      },
-      {
-        "manager_id": "todd",
-        "display_name": "Todd",
-        "team": "Iowa State",
-        "opponent": "Kansas State",
-        "week": 13,
-        "result": "W",
-        "direction": "O",
-        "draft_p_win": 0.397758,
-        "points_surprise": 0.602
-      },
-      {
-        "manager_id": "josh",
-        "display_name": "Josh",
-        "team": "Virginia",
-        "opponent": "Virginia Tech",
-        "week": 13,
-        "result": "W",
-        "direction": "O",
-        "draft_p_win": 0.41743,
-        "points_surprise": 0.583
-      },
-      {
-        "manager_id": "zach",
-        "display_name": "Zach",
-        "team": "Virginia Tech",
-        "opponent": "Virginia",
-        "week": 13,
-        "result": "L",
-        "direction": "O",
-        "draft_p_win": 0.58257,
-        "points_surprise": -0.583
-      },
-      {
-        "manager_id": "bryan",
-        "display_name": "Bryan",
-        "team": "Texas",
-        "opponent": "Texas A&M",
-        "week": 13,
-        "result": "W",
-        "direction": "U",
-        "draft_p_win": 0.461189,
-        "points_surprise": -0.539
-      },
-      {
-        "manager_id": "hauck",
-        "display_name": "Matt Hauck",
-        "team": "Kentucky",
-        "opponent": "Louisville",
-        "week": 13,
-        "result": "W",
-        "direction": "O",
-        "draft_p_win": 0.464873,
-        "points_surprise": 0.535
-      },
-      {
-        "manager_id": "mark",
-        "display_name": "Mark",
-        "team": "Duke",
-        "opponent": "Wake Forest",
-        "week": 13,
-        "result": "L",
-        "direction": "O",
-        "draft_p_win": 0.466716,
-        "points_surprise": -0.467
-      },
-      {
-        "manager_id": "matt_m",
-        "display_name": "Matt Merlene",
-        "team": "North Carolina",
-        "opponent": "NC State",
-        "week": 13,
-        "result": "W",
-        "direction": "U",
-        "draft_p_win": 0.533284,
-        "points_surprise": -0.467
-      },
-      {
-        "manager_id": "josh",
-        "display_name": "Josh",
-        "team": "Florida",
-        "opponent": "Florida State",
-        "week": 13,
-        "result": "W",
-        "direction": "U",
-        "draft_p_win": 0.538811,
-        "points_surprise": -0.461
-      },
-      {
-        "manager_id": "matt_m",
-        "display_name": "Matt Merlene",
-        "team": "Vanderbilt",
-        "opponent": "Tennessee",
-        "week": 13,
-        "result": "L",
-        "direction": "U",
-        "draft_p_win": 0.435546,
-        "points_surprise": 0.436
-      },
-      {
-        "manager_id": "bryan",
-        "display_name": "Bryan",
-        "team": "South Florida",
-        "opponent": "Tulane",
-        "week": 13,
-        "result": "W",
-        "direction": "O",
-        "draft_p_win": 0.619845,
-        "points_surprise": 0.38
-      },
-      {
-        "manager_id": "todd",
-        "display_name": "Todd",
-        "team": "South Florida",
-        "opponent": "Tulane",
-        "week": 13,
-        "result": "W",
-        "direction": "U",
-        "draft_p_win": 0.619845,
-        "points_surprise": -0.38
-      },
-      {
-        "manager_id": "mark",
-        "display_name": "Mark",
-        "team": "Maryland",
-        "opponent": "Penn State",
-        "week": 13,
-        "result": "L",
-        "direction": "U",
-        "draft_p_win": 0.373199,
-        "points_surprise": 0.373
-      },
-      {
-        "manager_id": "matt_m",
-        "display_name": "Matt Merlene",
-        "team": "Penn State",
-        "opponent": "Maryland",
-        "week": 13,
-        "result": "W",
-        "direction": "O",
-        "draft_p_win": 0.626801,
-        "points_surprise": 0.373
-      },
-      {
-        "manager_id": "bryan",
-        "display_name": "Bryan",
-        "team": "Kent State",
-        "opponent": "Eastern Michigan",
-        "week": 13,
-        "result": "L",
-        "direction": "O",
-        "draft_p_win": 0.318003,
-        "points_surprise": -0.318
-      },
-      {
-        "manager_id": "zach",
-        "display_name": "Zach",
-        "team": "LSU",
-        "opponent": "Arkansas",
-        "week": 13,
-        "result": "W",
-        "direction": "O",
-        "draft_p_win": 0.689974,
-        "points_surprise": 0.31
-      },
-      {
-        "manager_id": "todd",
-        "display_name": "Todd",
-        "team": "Boise State",
-        "opponent": "Colorado State",
-        "week": 13,
-        "result": "W",
-        "direction": "O",
-        "draft_p_win": 0.719249,
-        "points_surprise": 0.281
-      },
-      {
-        "manager_id": "josh",
-        "display_name": "Josh",
-        "team": "BYU",
-        "opponent": "Cincinnati",
-        "week": 13,
-        "result": "W",
-        "direction": "U",
-        "draft_p_win": 0.764548,
-        "points_surprise": -0.235
-      },
-      {
-        "manager_id": "matt_m",
-        "display_name": "Matt Merlene",
-        "team": "Texas Tech",
-        "opponent": "TCU",
-        "week": 13,
-        "result": "W",
-        "direction": "U",
-        "draft_p_win": 0.77115,
-        "points_surprise": -0.229
-      },
-      {
-        "manager_id": "todd",
-        "display_name": "Todd",
-        "team": "James Madison",
-        "opponent": "Coastal Carolina",
-        "week": 13,
-        "result": "W",
-        "direction": "U",
-        "draft_p_win": 0.788935,
-        "points_surprise": -0.211
-      },
-      {
-        "manager_id": "bryan",
-        "display_name": "Bryan",
-        "team": "Michigan",
-        "opponent": "Ohio State",
-        "week": 13,
-        "result": "L",
-        "direction": "U",
-        "draft_p_win": 0.188581,
-        "points_surprise": 0.189
-      },
-      {
-        "manager_id": "hauck",
-        "display_name": "Matt Hauck",
-        "team": "Ohio State",
-        "opponent": "Michigan",
-        "week": 13,
-        "result": "W",
-        "direction": "O",
-        "draft_p_win": 0.811419,
-        "points_surprise": 0.189
-      },
-      {
         "manager_id": "hauck",
         "display_name": "Matt Hauck",
         "team": "Navy",
-        "opponent": "Charlotte",
-        "week": 13,
-        "result": "W",
+        "opponent": "Army",
+        "week": 15,
+        "result": "L",
         "direction": "O",
-        "draft_p_win": 0.82889,
-        "points_surprise": 0.171
-      },
-      {
-        "manager_id": "mark",
-        "display_name": "Mark",
-        "team": "Notre Dame",
-        "opponent": "Syracuse",
-        "week": 13,
-        "result": "W",
-        "direction": "U",
-        "draft_p_win": 0.859048,
-        "points_surprise": -0.141
-      },
-      {
-        "manager_id": "hauck",
-        "display_name": "Matt Hauck",
-        "team": "Miami",
-        "opponent": "Boston College",
-        "week": 13,
-        "result": "W",
-        "direction": "U",
-        "draft_p_win": 0.891978,
-        "points_surprise": -0.108
-      },
-      {
-        "manager_id": "mark",
-        "display_name": "Mark",
-        "team": "Indiana",
-        "opponent": "Purdue",
-        "week": 13,
-        "result": "W",
-        "direction": "O",
-        "draft_p_win": 0.91454,
-        "points_surprise": 0.085
+        "draft_p_win": 0.566274,
+        "points_surprise": -0.566
       }
     ]
   },
@@ -1567,64 +1279,64 @@
         "manager_id": "todd",
         "display_name": "Todd",
         "p_win_pool": 1.0,
-        "finished": false,
+        "finished": true,
         "routes": [],
         "position": "+5.0 wins ahead of pace",
-        "intro": "Their chances are already very strong. The job now is to avoid a setback."
+        "intro": "The games are finished. The title is theirs."
       },
       {
         "manager_id": "mark",
         "display_name": "Mark",
         "p_win_pool": 0.0,
-        "finished": false,
+        "finished": true,
         "routes": [],
         "position": "+3.0 wins ahead of pace",
-        "intro": "There is no clear short-term route in this forecast. That does not mean they are eliminated; the rest of the season still has to play out."
+        "intro": "The games are finished. They did not finish on top."
       },
       {
         "manager_id": "josh",
         "display_name": "Josh",
         "p_win_pool": 0.0,
-        "finished": false,
+        "finished": true,
         "routes": [],
         "position": "+1.0 wins ahead of pace",
-        "intro": "There is no clear short-term route in this forecast. That does not mean they are eliminated; the rest of the season still has to play out."
+        "intro": "The games are finished. They did not finish on top."
       },
       {
         "manager_id": "bryan",
         "display_name": "Bryan",
         "p_win_pool": 0.0,
-        "finished": false,
+        "finished": true,
         "routes": [],
         "position": "0.0 wins on pace",
-        "intro": "There is no clear short-term route in this forecast. That does not mean they are eliminated; the rest of the season still has to play out."
+        "intro": "The games are finished. They did not finish on top."
       },
       {
         "manager_id": "hauck",
         "display_name": "Matt Hauck",
         "p_win_pool": 0.0,
-        "finished": false,
+        "finished": true,
         "routes": [],
-        "position": "-0.5 wins behind pace",
-        "intro": "There is no clear short-term route in this forecast. That does not mean they are eliminated; the rest of the season still has to play out."
+        "position": "-1.0 wins behind pace",
+        "intro": "The games are finished. They did not finish on top."
       },
       {
         "manager_id": "matt_m",
         "display_name": "Matt Merlene",
         "p_win_pool": 0.0,
-        "finished": false,
+        "finished": true,
         "routes": [],
         "position": "-2.0 wins behind pace",
-        "intro": "There is no clear short-term route in this forecast. That does not mean they are eliminated; the rest of the season still has to play out."
+        "intro": "The games are finished. They did not finish on top."
       },
       {
         "manager_id": "zach",
         "display_name": "Zach",
         "p_win_pool": 0.0,
-        "finished": false,
+        "finished": true,
         "routes": [],
         "position": "-6.0 wins behind pace",
-        "intro": "There is no clear short-term route in this forecast. That does not mean they are eliminated; the rest of the season still has to play out."
+        "intro": "The games are finished. They did not finish on top."
       }
     ],
     "trials": 20000,
@@ -1636,41 +1348,6 @@
     "available": true,
     "baseline_date": "2026-08-24T02:36:43.667506+00:00",
     "teams": [
-      {
-        "team": "Navy",
-        "remaining_games": 1,
-        "compared_games": 1,
-        "unrated_games": 0,
-        "schedule_win_change": -0.011,
-        "opponent_rating_change": 0.6,
-        "direction": "harder",
-        "owners": [
-          {
-            "manager_id": "hauck",
-            "display_name": "Matt Hauck",
-            "direction": "O",
-            "line": 7.5,
-            "expected_points_change": -0.011,
-            "effect": "hurts"
-          }
-        ],
-        "opponents": [
-          {
-            "id": 401862844,
-            "start_date": "2026-12-12T20:00:00.000Z",
-            "opponent": "Army",
-            "home_away": "away",
-            "week": 15,
-            "neutral": true,
-            "draft_rating": -2.4,
-            "current_rating": -1.8,
-            "rating_change": 0.6,
-            "draft_p_win": 0.566274,
-            "schedule_only_p_win": 0.555328,
-            "win_change": -0.0109
-          }
-        ]
-      },
       {
         "team": "BYU",
         "remaining_games": 0,
@@ -1925,6 +1602,26 @@
             "display_name": "Bryan",
             "direction": "U",
             "line": 8.5,
+            "expected_points_change": null,
+            "effect": "unavailable"
+          }
+        ],
+        "opponents": []
+      },
+      {
+        "team": "Navy",
+        "remaining_games": 0,
+        "compared_games": 0,
+        "unrated_games": 0,
+        "schedule_win_change": null,
+        "opponent_rating_change": null,
+        "direction": "unavailable",
+        "owners": [
+          {
+            "manager_id": "hauck",
+            "display_name": "Matt Hauck",
+            "direction": "O",
+            "line": 7.5,
             "expected_points_change": null,
             "effect": "unavailable"
           }
@@ -2200,101 +1897,17 @@
         "opponents": []
       }
     ],
-    "changed_teams": 1,
-    "compared_teams": 1,
-    "summary": "Changes in opponent strength are reshaping the road ahead.",
+    "changed_teams": 0,
+    "compared_teams": 0,
+    "summary": "No remaining games with ratings in both snapshots are available to compare.",
     "method": "Same remaining opponents and venues, picked team held at its draft SP+ rating. Only opponent ratings change. Unrated opponents are excluded; coverage is shown. This measures schedule change, not total team improvement."
   },
   "leverage": {
     "board": "projection",
     "available": true,
-    "week": 15,
+    "week": null,
     "trials": 20000,
-    "games": [
-      {
-        "team": "Navy",
-        "opponent": "Army",
-        "week": 15,
-        "home_away": "away",
-        "neutral": true,
-        "p_team_win": 0.488891,
-        "impact": 0.0,
-        "managers": [
-          {
-            "manager_id": "bryan",
-            "display_name": "Bryan",
-            "p_if_win": 0.0,
-            "p_if_loss": 0.0,
-            "swing": 0.0,
-            "pace_now": 0.0,
-            "pace_if_win": 0.0,
-            "pace_if_loss": 0.0
-          },
-          {
-            "manager_id": "hauck",
-            "display_name": "Matt Hauck",
-            "p_if_win": 0.0,
-            "p_if_loss": 0.0,
-            "swing": 0.0,
-            "pace_now": -0.5111092824828374,
-            "pace_if_win": 1.1102230246251565e-16,
-            "pace_if_loss": -0.9999999999999999
-          },
-          {
-            "manager_id": "josh",
-            "display_name": "Josh",
-            "p_if_win": 0.0,
-            "p_if_loss": 0.0,
-            "swing": 0.0,
-            "pace_now": 1.0,
-            "pace_if_win": 1.0,
-            "pace_if_loss": 1.0
-          },
-          {
-            "manager_id": "mark",
-            "display_name": "Mark",
-            "p_if_win": 0.0,
-            "p_if_loss": 0.0,
-            "swing": 0.0,
-            "pace_now": 3.0,
-            "pace_if_win": 3.0,
-            "pace_if_loss": 3.0
-          },
-          {
-            "manager_id": "matt_m",
-            "display_name": "Matt Merlene",
-            "p_if_win": 0.0,
-            "p_if_loss": 0.0,
-            "swing": 0.0,
-            "pace_now": -2.0,
-            "pace_if_win": -2.0,
-            "pace_if_loss": -2.0
-          },
-          {
-            "manager_id": "todd",
-            "display_name": "Todd",
-            "p_if_win": 1.0,
-            "p_if_loss": 1.0,
-            "swing": 0.0,
-            "pace_now": 5.0,
-            "pace_if_win": 5.0,
-            "pace_if_loss": 5.0
-          },
-          {
-            "manager_id": "zach",
-            "display_name": "Zach",
-            "p_if_win": 0.0,
-            "p_if_loss": 0.0,
-            "swing": 0.0,
-            "pace_now": -6.0,
-            "pace_if_win": -6.0,
-            "pace_if_loss": -6.0
-          }
-        ],
-        "headline": "No clear edge for either side.",
-        "story": "This result does not meaningfully separate the managers in the forecast."
-      }
-    ],
+    "games": [],
     "method": "One game forced each way; all other draws shared, ratings fixed. Tied titles split equally. Monte Carlo estimates."
   }
 }

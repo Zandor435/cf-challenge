@@ -4,11 +4,11 @@
     "season": 2026,
     "as_of_week": null,
     "draft_status": "final",
-    "generated_at": "2026-12-06T16:18:04.121249+00:00",
+    "generated_at": "2026-12-13T22:45:16.270388+00:00",
     "scoring_metric": "pace",
     "count_conference_championship": false,
     "pace_stale": false,
-    "cache_fetched_at": "2026-12-06T16:18:03.812800+00:00"
+    "cache_fetched_at": "2026-12-13T22:45:16.025204+00:00"
   },
   "managers": [
     {
@@ -3528,7 +3528,7 @@
       "display_name": "Matt Hauck",
       "banked_total": -1.0,
       "floor": -1.0,
-      "ceiling": 0.0,
+      "ceiling": -1.0,
       "picks": [
         {
           "team": "Navy",
@@ -3536,29 +3536,16 @@
           "line": 7.5,
           "direction": "O",
           "banked_wins": 5,
-          "banked_losses": 6,
-          "games_remaining": 1,
+          "banked_losses": 7,
+          "games_remaining": 0,
           "banked_delta": -2.5,
           "floor": -2.5,
-          "ceiling": -1.5,
+          "ceiling": -2.5,
           "status": "DEAD",
-          "expected_delta": -2.0111092824828374,
-          "expected_delta_display": "-2.0",
-          "expected_final_wins": 5.488890717517163,
-          "remaining_games": [
-            {
-              "id": 401862844,
-              "start_date": "2026-12-12T20:00:00.000Z",
-              "opponent": "Army",
-              "home_away": "away",
-              "week": 15,
-              "neutral": true,
-              "p_win": 0.4888907175171625,
-              "p_win_pct": "49%",
-              "bucket": "toss_up",
-              "probability_estimated": false
-            }
-          ],
+          "expected_delta": -2.5,
+          "expected_delta_display": "-2.5",
+          "expected_final_wins": 5.0,
+          "remaining_games": [],
           "played_games": [
             {
               "id": 401862696,
@@ -3735,11 +3722,27 @@
               "forecast_captured_at": "2026-11-22T15:12:50.470817+00:00",
               "forecast_source": "published projection",
               "probability_estimated": false
+            },
+            {
+              "id": 401862844,
+              "start_date": "2026-12-12T20:00:00.000Z",
+              "opponent": "Army",
+              "home_away": "away",
+              "week": 15,
+              "neutral": true,
+              "result": "L",
+              "completed": true,
+              "p_win": 0.4888907175171625,
+              "p_win_pct": "49%",
+              "bucket": "toss_up",
+              "forecast_captured_at": "2026-12-06T16:18:04.121249+00:00",
+              "forecast_source": "published projection",
+              "probability_estimated": false
             }
           ],
           "outlook": {
             "likely_wins": 0,
-            "toss_ups": 1,
+            "toss_ups": 0,
             "likely_losses": 0
           }
         },
@@ -4392,10 +4395,10 @@
           }
         }
       ],
-      "expected_total": -0.5111092824828374,
-      "expected_total_display": "-0.5",
-      "expected_total_move": 0.009249825064187256,
-      "expected_total_move_display": "0.0",
+      "expected_total": -1.0,
+      "expected_total_display": "-1.0",
+      "expected_total_move": -0.4888907175171626,
+      "expected_total_move_display": "-0.5",
       "rank": 5
     },
     {
