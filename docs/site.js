@@ -46,6 +46,8 @@ const PAGE_NAV = [
   { label: 'WEEKLY RECAP', kind: 'link',   href: 'svp.html' },
   { label: 'PROFILES',     kind: 'link',   href: 'managers.html' },
   { label: 'ANALYTICS',    kind: 'link',   href: 'analytics.html' },
+  // Season-end front page (champion.html). Added 2026-12-15, additive only.
+  { label: 'CHAMPION',     kind: 'link',   href: 'champion.html' },
 ];
 
 // ---------- helpers --------------------------------------------------------

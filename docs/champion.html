@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Champion — CF Challenge</title>
+<meta name="description" content="Season-end front page: the champion, the cup, and the Fat Van Pelt recap.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<!-- PAGE-LOCAL STYLES. Everything below is scoped under .np (newspaper) so no
+     other page can shift when this one changes; style.css is loaded only for
+     the shared masthead and tab strip. -->
+<style>
+  body.np-ground { background: #ece6d6; }
+  .np {
+    --ink: #1b1a17; --ink-2: #4a463e; --ink-3: #7a7466; --paper: #f6f2e7;
+    --rule: #1b1a17; --serif: Georgia, 'Times New Roman', Times, serif;
+    max-width: 1180px; margin: 18px auto 48px; padding: 26px 34px 34px;
+    background: var(--paper); color: var(--ink);
+    box-shadow: 0 1px 0 #d8d0bb, 0 10px 30px rgba(40,30,10,.12);
+    font-family: var(--serif);
+  }
+  .np-ears { display: flex; justify-content: space-between; gap: 12px;
+    font-family: var(--mono); font-size: .68rem; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--ink-2); }
+  .np-plate { text-align: center; margin: 10px 0 6px; }
+  .np-plate .np-name { font-family: var(--serif); font-weight: 700;
+    font-size: clamp(2.2rem, 6.4vw, 4.6rem); line-height: 1; letter-spacing: -.01em;
+    font-variant: small-caps; }
+  .np-plate .np-motto { font-style: italic; font-size: .92rem; color: var(--ink-2); margin-top: 6px; }
+  .np-dateline { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px;
+    border-top: 3px double var(--rule); border-bottom: 1px solid var(--rule);
+    padding: 6px 2px; margin: 10px 0 18px;
+    font-family: var(--mono); font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; }
+  .np-kicker { font-family: var(--display); font-weight: 700; font-size: .8rem;
+    letter-spacing: .14em; text-transform: uppercase; color: #8a1c1c; text-align: center; }
+  .np-headline { font-family: var(--display); font-weight: 900; text-transform: uppercase;
+    font-size: clamp(2rem, 5.6vw, 4.2rem); line-height: .95; letter-spacing: -.01em;
+    text-align: center; margin: 6px auto 10px; max-width: 18ch; }
+  .np-deck { font-size: clamp(1.02rem, 1.7vw, 1.28rem); line-height: 1.35; font-style: italic;
+    text-align: center; color: var(--ink-2); max-width: 62ch; margin: 0 auto 18px; }
+
+  .np-grid { display: grid; grid-template-columns: minmax(0, 1fr) 290px; gap: 0 30px;
+    border-top: 1px solid var(--rule); padding-top: 18px; }
+  .np-lead { min-width: 0; }
+  .np-rail { border-left: 1px solid var(--rule); padding-left: 24px; }
+
+  figure.np-photo { margin: 0 0 16px; }
+  .np-photo-frame { position: relative; background: #ddd5c0; border: 1px solid var(--rule); overflow: hidden; }
+  .np-photo-frame img.np-main { display: block; width: 100%; height: auto; }
+  /* Portrait fallback (no scene art yet): the champion's own art, centred,
+     with the rest of the league in a grayscale strip under it. */
+  .np-photo[data-mode="portrait"] .np-photo-frame { display: flex; justify-content: center; background: #2a2722; }
+  .np-photo[data-mode="portrait"] img.np-main { width: auto; max-width: 100%; max-height: 560px; }
+  .np-losers { display: none; gap: 8px; padding: 10px; background: #e4ddca; border: 1px solid var(--rule); border-top: none; overflow-x: auto; }
+  .np-photo[data-mode="portrait"] .np-losers { display: flex; }
+  .np-loser { flex: 0 0 auto; width: 74px; text-align: center; font-family: var(--mono);
+    font-size: .58rem; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); }
+  .np-loser img { width: 74px; height: 74px; object-fit: cover; border-radius: 50%;
+    filter: grayscale(1) contrast(1.05); border: 1px solid var(--ink-3); display: block; margin: 0 auto 4px; }
+  figcaption.np-cap { font-size: .86rem; line-height: 1.4; color: var(--ink-2); margin-top: 8px;
+    padding-bottom: 8px; border-bottom: 1px solid #c9c0aa; }
+  figcaption.np-cap b { color: var(--ink); font-family: var(--display); text-transform: uppercase;
+    letter-spacing: .05em; font-size: .78rem; margin-right: 6px; }
+
+  .np-byline { font-family: var(--display); font-weight: 700; text-transform: uppercase;
+    letter-spacing: .08em; font-size: .78rem; margin: 6px 0 12px; }
+  .np-byline span { color: var(--ink-3); font-weight: 400; letter-spacing: .04em; text-transform: none;
+    font-family: var(--serif); font-style: italic; font-size: .9rem; margin-left: 6px; }
+  .np-body { column-count: 2; column-gap: 28px; column-rule: 1px solid #c9c0aa;
+    font-size: 1.02rem; line-height: 1.55; text-align: justify; hyphens: auto; }
+  .np-body p { margin: 0 0 .85em; text-indent: 1.4em; break-inside: avoid-column; }
+  .np-body p:first-child { text-indent: 0; }
+  .np-body p:first-child::first-letter { float: left; font-family: var(--display); font-weight: 900;
+    font-size: 3.6em; line-height: .82; padding: 4px 8px 0 0; }
+  .np-body p.np-signoff { font-style: italic; text-indent: 0; color: var(--ink-2); }
+
+  .np-box { margin-bottom: 22px; }
+  .np-box h2 { font-family: var(--display); font-weight: 900; text-transform: uppercase;
+    font-size: .95rem; letter-spacing: .1em; border-top: 3px double var(--rule);
+    border-bottom: 1px solid var(--rule); padding: 5px 0; margin: 0 0 8px; }
+  .np-table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  .np-table td { padding: 5px 2px; border-bottom: 1px dotted #b9af97; vertical-align: baseline; }
+  .np-table td.n { font-family: var(--mono); font-size: .8rem; text-align: right; white-space: nowrap; }
+  .np-table tr.champ td { font-weight: 700; }
+  .np-table td.rk { width: 1.6em; font-family: var(--mono); font-size: .75rem; color: var(--ink-3); }
+  .np-pick { padding: 7px 0; border-bottom: 1px dotted #b9af97; }
+  .np-pick-top { display: flex; justify-content: space-between; gap: 8px; font-weight: 700; }
+  .np-pick-top .n { font-family: var(--mono); font-size: .85rem; }
+  .np-pick-sub { font-size: .82rem; color: var(--ink-2); margin-top: 2px; }
+  .np-pick.miss .np-pick-top { color: var(--ink-3); text-decoration: line-through; text-decoration-thickness: 1px; }
+  .np-stat { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .np-stat div { border: 1px solid var(--rule); padding: 8px; text-align: center; }
+  .np-stat b { display: block; font-family: var(--display); font-weight: 900; font-size: 1.6rem; line-height: 1; }
+  .np-stat span { font-family: var(--mono); font-size: .6rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
+  .np-foot { margin-top: 20px; border-top: 1px solid var(--rule); padding-top: 8px; font-family: var(--mono);
+    font-size: .62rem; letter-spacing: .05em; color: var(--ink-3); text-transform: uppercase; text-align: center; }
+  .np-msg { text-align: center; padding: 60px 10px; font-size: 1.1rem; }
+
+  @media (max-width: 860px) {
+    .np { margin: 0; padding: 16px 16px 26px; box-shadow: none; }
+    .np-grid { grid-template-columns: 1fr; }
+    .np-rail { border-left: none; padding-left: 0; border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 8px; }
+    .np-body { column-count: 1; text-align: left; }
+    .np-ears span:last-child { display: none; }
+  }
+</style>
+</head>
+<body class="np-ground">
+
+<header class="svp-masthead">
+  <div class="svp-masthead-inner">
+    <a class="svp-wordmark" href="index.html" id="brand-link">CF <span>Challenge</span></a>
+    <nav class="svp-nav" id="page-nav" aria-label="Site sections"></nav>
+    <span class="svp-week" id="group-label"></span>
+  </div>
+</header>
+
+<main class="np" id="np">
+  <div class="np-ears"><span>Final Edition</span><span id="np-ear-right"></span></div>
+  <div class="np-plate">
+    <div class="np-name">The Over&#8209;Under Gazette</div>
+    <div class="np-motto">All the picks that were fit to print, and several that were not</div>
+  </div>
+  <div class="np-dateline"><span id="np-date"></span><span id="np-league"></span><span>Price: your dignity</span></div>
+
+  <div id="np-content"><p class="np-msg">Stopping the presses&hellip;</p></div>
+</main>
+
+<script src="site.js"></script>
+<script>
+'use strict';
+(function () {
+  const groupId = currentGroupId();
+  const content = $('np-content');
+
+  // Nav: same PAGE_NAV as every page; this page's own tab is the current one.
+  function renderNav(g) {
+    const { raw: q, attr: qAttr } = navQuery(g);
+    $('page-nav').innerHTML = PAGE_NAV.filter((p) => p.kind !== 'soon').map((p) =>
+      p.href === 'champion.html'
+        ? `<span class="nav-btn" aria-current="true">${esc(p.label)}</span>`
+        : `<a class="nav-btn" href="${esc(p.href)}${qAttr}">${esc(p.label)}</a>`).join('');
+    $('brand-link').setAttribute('href', `index.html${q}`);
+  }
+
+  if (!groupId) {
+    renderNav(GROUPS[0].id);
+    content.innerHTML = `<p class="np-msg">No league by that name. The presses are idle.</p>`;
+    return;
+  }
+  renderNav(groupId);
+  const label = groupLabel(groupId);
+  $('group-label').textContent = label;
+  $('np-league').textContent = label;
+
+  const sign = (n) => fmtSigned(n);
+  const pctTxt = (n) => `${n}%`;
+
+  // Image ladder: scene art (champion.json.art, then the conventional path),
+  // then the champion's own profile art. Reaching the profile tier switches
+  // the figure to portrait mode, which adds the grayscale strip of everybody
+  // else -- the page never shows an empty frame.
+  function photoLadder(g, id, art) {
+    const scene = [art, `assets/champions/${g}/${id}.webp`].filter(Boolean);
+    const portrait = [`assets/profiles/${g}/${id}.webp`, `assets/profiles/${g}/${id}_01.webp`,
+                      `assets/portraits/${g}/${id}.webp`];
+    return { scene, portrait };
+  }
+
+  function mountPhoto(fig, ladder) {
+    const img = fig.querySelector('img.np-main');
+    const queue = [...ladder.scene.map((s) => [s, 'scene']), ...ladder.portrait.map((s) => [s, 'portrait'])];
+    const next = () => {
+      const step = queue.shift();
+      if (!step) { fig.querySelector('.np-photo-frame').hidden = true; return; }
+      fig.dataset.mode = step[1];
+      img.src = step[0];
+    };
+    img.addEventListener('error', next);
+    img.addEventListener('load', () => {
+      fig.querySelector('figcaption').innerHTML = fig.dataset.mode === 'scene'
+        ? fig.dataset.capScene : fig.dataset.capPortrait;
+    });
+    next();
+  }
+
+  fetchJSON(`data/${groupId}/champion.json`).then((d) => {
+    const c = d.champion;
+    const others = d.final_table.filter((r) => r.manager_id !== c.manager_id);
+    const names = others.map((r) => r.display_name);
+    const list = names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names[0];
+    $('np-ear-right').textContent = `Season ${d.season} · Late City Final`;
+    $('np-date').textContent = `Vol. ${d.season} · Final Standings`;
+    document.title = `${c.display_name} wins ${label} — CF Challenge`;
+
+    const col = d.column;
+    const headline = col ? col.headline : `${c.display_name} Wins ${label}`;
+    const deck = col ? col.deck : `Final: ${c.display_name} ${sign(c.total)}, ${d.runner_up.display_name} ${sign(d.runner_up.total)}.`;
+    const paras = col ? col.paragraphs : [];
+    const last = paras.length - 1;
+
+    const r = d.race;
+    const picks = c.picks.map((p) => {
+      const g = p.best_swing_game;
+      const swing = g ? `Swing: ${g.result === 'W' ? 'beat' : 'lost to'} ${esc(g.opponent)}, Wk ${g.week} (${g.pregame_win_pct}% pregame)` : '';
+      return `<div class="np-pick${p.hit ? '' : ' miss'}">
+        <div class="np-pick-top"><span>${esc(p.team)} ${esc(p.direction_word)} ${fmtLine(p.line)}</span><span class="n">${sign(p.delta)}</span></div>
+        <div class="np-pick-sub">Finished ${esc(p.record)}${swing ? ' · ' + swing : ''}</div></div>`;
+    }).join('');
+
+    const table = d.final_table.map((row) => `<tr class="${row.manager_id === c.manager_id ? 'champ' : ''}">
+        <td class="rk">${row.rank}</td><td>${esc(row.display_name)}</td>
+        <td class="n">${row.hits}/${row.picks_count}</td><td class="n">${sign(row.total)}</td></tr>`).join('');
+
+    const losers = others.map((row) => `<div class="np-loser">
+        <img src="assets/portraits/${esc(groupId)}/${esc(row.manager_id)}-face.webp" alt="" onerror="this.style.visibility='hidden'">
+        ${esc(row.display_name)}</div>`).join('');
+
+    content.innerHTML = `
+      <p class="np-kicker">Season ${d.season} · Champion Crowned</p>
+      <h1 class="np-headline">${esc(headline)}</h1>
+      <p class="np-deck">${esc(deck)}</p>
+      <div class="np-grid">
+        <article class="np-lead">
+          <figure class="np-photo" id="np-photo">
+            <div class="np-photo-frame"><img class="np-main" alt="${esc(c.display_name)}, ${esc(label)} champion"></div>
+            <div class="np-losers" aria-label="The rest of the league">${losers}</div>
+            <figcaption class="np-cap"></figcaption>
+          </figure>
+          <div class="np-byline">By Fat Van Pelt <span>Chief Overthinker &amp; Professional Uncle</span></div>
+          <div class="np-body">${paras.map((p, i) =>
+            `<p${i === last && /^That's the column/.test(p) ? ' class="np-signoff"' : ''}>${esc(p)}</p>`).join('')}</div>
+        </article>
+        <aside class="np-rail">
+          <section class="np-box">
+            <h2>The Final Line</h2>
+            <div class="np-stat">
+              <div><b>${sign(c.total)}</b><span>Champion total</span></div>
+              <div><b>${sign(d.margin).replace('+', '')}</b><span>Margin over ${esc(d.runner_up.display_name)}</span></div>
+              <div><b>${c.hits}/${c.picks_count}</b><span>Picks cashed</span></div>
+              <div><b>${r ? pctTxt(r.low_odds_pct) : '—'}</b><span>Low-water odds${r ? ', Wk ' + r.low_odds_week : ''}</span></div>
+            </div>
+          </section>
+          <section class="np-box"><h2>The Winning Card</h2>${picks}</section>
+          <section class="np-box"><h2>Final Standings</h2>
+            <table class="np-table"><tbody>${table}</tbody></table></section>
+        </aside>
+      </div>
+      <p class="np-foot">Every number on this page is computed from the final standings. The prose is opinion. The arithmetic is not.</p>`;
+
+    const fig = $('np-photo');
+    fig.dataset.capScene = `<b>Champion</b>${esc(c.display_name)} hoists the Over&#8209;Under Cup while ${esc(list)} take it about as well as you would expect.`;
+    fig.dataset.capPortrait = `<b>Champion</b>${esc(c.display_name)}, ${esc(label)}, ${sign(c.total)}. Below: ${esc(list)}, who would like a word with the schedule.`;
+    mountPhoto(fig, photoLadder(groupId, c.manager_id, d.art));
+  }).catch(() => {
+    content.innerHTML = `<p class="np-msg">No champion has been crowned in ${esc(label)} yet. The presses wait for the final whistle.</p>`;
+  });
+})();
+</script>
+</body>
+</html>

@@ -51,6 +51,7 @@
       <span class="nav-btn" aria-current="true">Weekly recap</span>
       <a class="nav-btn" href="managers.html">Profiles</a>
       <a class="nav-btn" href="analytics.html">Analytics</a>
+      <a class="nav-btn" href="champion.html">Champion</a>
     </nav>
     <!-- Filled from standings.json meta.as_of_week by the script below;
          deliberately empty in the markup so nothing false can render. -->
@@ -202,7 +203,7 @@
   (function () {
     var q = location.search;
     if (q) {
-      ['index.html', 'managers.html', 'analytics.html'].forEach(function (page) {
+      ['index.html', 'managers.html', 'analytics.html', 'champion.html'].forEach(function (page) {
         document.querySelectorAll('a[href="' + page + '"]').forEach(function (a) {
           a.setAttribute('href', page + q);
         });
